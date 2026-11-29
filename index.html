@@ -189,6 +189,42 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 }
 @media(max-width:380px){#topbar .in{padding-inline:8px;gap:4px}#topbar b{font-size:17px;letter-spacing:0}#topbar .play-btn{font-size:13px!important;border-width:8px 15px!important;border-image-width:8px 15px!important;padding:2px 4px!important}.promo-nav-lang{padding:4px 5px}.promo-extra summary{gap:10px;padding:14px}.promo-extra-toggle{flex-basis:32px;height:32px}}
 
+
+/* Mobile viewport contract: all content stays within equal left/right gutters. */
+@media (max-width: 900px) {
+  html { width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none;-webkit-text-size-adjust:100%;text-size-adjust:100%; }
+  body {width:100%;max-width:100%;min-width:0;margin:0;overflow-x:hidden;overscroll-behavior-x:none;}
+  #promo-russian,#promo-english,#promo-russian>div {width:100%;max-width:100%;min-width:0;contain:inline-size;overflow-x:clip;}
+  #promo-russian section,#promo-english section {min-width:0;max-width:100%;box-sizing:border-box;}
+  #promo-russian .wrap,#promo-english .wrap {width:100%;max-width:100%;min-width:0;contain:inline-size;align-self:stretch;padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right));}
+  #promo-russian .wrap>*,#promo-english .wrap>* {min-width:0;max-width:100%;box-sizing:border-box;}
+  #promo-russian .grid,#promo-english .grid,.steps,.fieldwrap,.npanel {width:100%;max-width:100%;min-width:0;}
+  .grid>*,.steps>*,.npanel>*,.fieldwrap>*,.promo-extra-grid>* {min-width:0;max-width:100%;box-sizing:border-box;}
+  .grid.gm {grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr))!important;}
+  .grid.gb {grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))!important;}
+  .promo-sets,.promo-set,.promo-set-items {min-width:0;max-width:100%;box-sizing:border-box;}
+  .promo-set-items {contain:inline-size;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scroll-snap-type:x proximity;}
+  #topbar {left:0;right:0;width:100%;max-width:100%;overflow:hidden;}
+  #topbar .in {width:100%;min-width:0;max-width:100%;box-sizing:border-box;}
+  #topbar #promo-nav-ru,#topbar #promo-nav-en {width:100%;max-width:100%;min-width:0;contain:inline-size;overscroll-behavior-x:contain;}
+  .promo-extra,.promo-extra-grid {width:100%;min-width:0;max-width:100%;}
+  .promo-extra-card img {width:100%;max-width:100%;}
+  .card,.npc,.shot,.mc,.bc,.ninfo,.nhero {max-width:100%;min-width:0;}
+  .head,.head>* {min-width:0;max-width:100%;overflow-wrap:anywhere;}
+  .promo-primary,.promo-secondary,.promo-language-switch {max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;}
+  .lb {width:100%;max-width:100%;height:100%;overflow:hidden;}
+  .lb-view {overscroll-behavior:contain;}
+}
+@media(max-width:520px){
+  #promo-russian>div{gap:36px!important;padding-bottom:40px!important}
+  #promo-russian .wrap,#promo-english .wrap{padding-inline:12px}
+  .sec{gap:18px!important}
+  h2.h{font-size:clamp(28px,8vw,36px);line-height:1.12}
+  h3.sub{font-size:26px}.card h3{font-size:24px}p.lead{font-size:16px;line-height:1.55}
+  .gm{gap:8px}.mc{padding:9px 5px;font-size:12px;overflow-wrap:anywhere}
+  .promo-extra-grid{padding:0 10px 10px;gap:10px}.promo-extra summary{padding:14px}
+}
+
 </style>
 
 </head>
