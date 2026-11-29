@@ -97,7 +97,7 @@ html.js .rv.in{opacity:1;transform:none}
 .elx figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px;font-family:'Golos Text',system-ui,sans-serif;font-size:13px;color:#cfc6dc;text-align:center}
 .elx .fr{width:100%;max-width:68px;aspect-ratio:1/1;box-sizing:border-box;border:4px solid var(--c);border-radius:15px;background:color-mix(in srgb,var(--c) 16%,transparent);padding:6px}
 .elx .fr img{width:100%;height:100%;object-fit:contain}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,16,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb{position:fixed;inset:0;z-index:100;background:#000;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 10px 50px #000}
 .shot img,.bc img.bgi{cursor:zoom-in}
@@ -127,7 +127,7 @@ body>div:not(.lb){max-width:100%;box-sizing:border-box}
 @media(max-width:700px){.wrap{width:100%;padding-left:clamp(12px,3vw,20px);padding-right:clamp(12px,3vw,20px)}.grid{min-width:0}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
 /* Просмотр без изменения разметки и прокрутки страницы */
 .promo-zoomable{cursor:zoom-in}
-.lb{position:fixed!important;inset:0!important;z-index:99999!important;display:none!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;width:100%;height:100%;padding:18px!important;background:rgba(10,8,16,.94);overflow:hidden}
+.lb{position:fixed!important;inset:0!important;z-index:99999!important;display:none!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;width:100%;height:100%;padding:18px!important;background:#000;overflow:hidden}
 .lb.on{display:grid!important;place-items:center!important;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
 .lb>img{display:block!important;position:static!important;width:auto!important;height:auto!important;max-width:calc(100vw - 36px)!important;max-height:calc(100vh - 48px)!important;max-height:calc(100dvh - 48px)!important;object-fit:contain!important;aspect-ratio:auto!important;margin:auto!important;justify-self:center!important;align-self:center!important;min-width:0;flex:none!important;border-radius:8px;box-shadow:0 10px 50px #000;cursor:default}
 .lb-close{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:100000;display:flex;align-items:center;gap:8px;min-height:44px;padding:9px 14px;border:1px solid #d8bc80;border-radius:10px;background:#2d2035;color:#fff4df;font:600 15px 'Golos Text',sans-serif;box-shadow:0 5px 24px #000a;cursor:pointer}
