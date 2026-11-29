@@ -376,12 +376,86 @@ paths = [
   "promo/x-quartz.webp",
   "promo/x-graphite.webp"
 ]
+# Previously verified full-resolution assets from the game repository.
+expected = {
+  "promo/originals/spells/strike.png": "7e75827fd52e24925ce48fcbbfcdd982277ecde9",
+  "promo/originals/spells/lightning.png": "a13d42851e6fdf7ebd1b746c38e727004c8cafa0",
+  "promo/originals/spells/fire.png": "8de8d24d2207e2d261f150bc44141a19f7f19148",
+  "promo/originals/spells/square.png": "dc53e2f0edb3553b43bc56e2fd0d89e5ca32baa5",
+  "promo/originals/spells/transmute.png": "77efcbf4391b8a105aac21b2295cf3efe9641cc7",
+  "promo/originals/spells/heal.png": "59b0dca7e55aeb35a0b64e4dc5e5c0c653d9e4c4",
+  "promo/originals/spells/chaos.png": "a588e8a51818bd2511ed255058c40a99323b697c",
+  "promo/originals/spells/pierce.png": "8eb8b8ad09ff842856f4f61cc990f80e2067e1c8",
+  "promo/originals/spells/mirror.png": "358a21f5bbaf1a7d4255f853a25102a968ad95d7",
+  "promo/originals/spells/tide.png": "bb8d68ff9d59fddb56da2bd2339d82d0735ab133",
+  "promo/originals/spells/sacrifice.png": "5d96c8f1021a2ee4c8c28367092bc515a3940b90",
+  "promo/originals/spells/fury.png": "28b84ba6d0495fc97f954ad30eca5d3d6b31eaf5",
+  "promo/full/illustrations/emblem-human.webp": "a9d1959d8f675c2b8c9795b76ca4dabb03fda710",
+  "promo/full/illustrations/emblem-dwarf.webp": "53a999c85d1345304e1ac05f13e34bd3006565b8",
+  "promo/full/illustrations/emblem-elf.webp": "edbb564fad74784bccc9be987f968b8ceffe8145",
+  "promo/full/illustrations/emblem-lizard.webp": "0ebebccc321f54eb9c006f1a71d240802edc8faa",
+  "promo/full/illustrations/fig-hero-human-m.webp": "d29dd03312e99ee17ee5fc4527c32e31640d6037",
+  "promo/full/illustrations/fig-hero-human-f.webp": "c45614ec370a15ead05d722806079132113b9d50",
+  "promo/full/illustrations/fig-hero-dwarf-m.webp": "3dbaee986d037c352fccb9b42ddc13174d77ee88",
+  "promo/full/illustrations/fig-hero-dwarf-f.webp": "6ab390e230e46315ae88348dea98cc9477b83f53",
+  "promo/full/illustrations/fig-hero-elf-m.webp": "8047be5c0caaaec08e775c33e27b53fcb9dbb22a",
+  "promo/full/illustrations/fig-hero-elf-f.webp": "ae8ff50a67983636a6e58f3f1ee46b10c6df32bc",
+  "promo/full/illustrations/fig-hero-lizard-m.webp": "508bb87f3c1e900f686ea7121ce9c651f2ae9efc",
+  "promo/full/illustrations/fig-hero-lizard-f.webp": "0d7015c7760047ee9340e84f3ab4da4e20a84fa9",
+  "art/ui/bg-castle.webp": "6ddd5e18d54119563fa9446d0b47b16b05e90963",
+  "art/ui/bg-old-mine.webp": "90c91e674b19d753fd467c375259602cf298b2db",
+  "art/ui/bg-bank.webp": "2297f5ea6e7e456f4534316479c7911fd80c4219",
+  "art/ui/bg-jeweler.webp": "f3f73d160eceec8a012857c46a652b7ee44cdf0d",
+  "art/ui/bg-lighthouse.webp": "10a2b09001fe0616891edbb9bb1067dd2ec41c53",
+  "art/ui/bg-valor.webp": "548f113e5da40a7389bd29460d022238224c25c5",
+  "promo/full/illustrations/p-dog.webp": "c286e18f345bb5bde9e7cdbce32ef1e4bc407506",
+  "promo/full/illustrations/p-cat.webp": "4da466919cc49f918384b863345984832a168f42",
+  "promo/full/illustrations/p-hamster.webp": "a4f6504be756dedfeeeef82e93a9a68459a6478f",
+  "promo/full/illustrations/p-turtle.webp": "6835a3bfcf97e6652d6390d20298b28213bacbeb",
+  "promo/full/illustrations/p-wolf.webp": "7e4c48d4d55dcfc17c7dbc0c1032b5c20da0825d",
+  "promo/full/illustrations/p-bear.webp": "c2222bcf68db09542737f98139afe6e6174917c1",
+  "promo/full/illustrations/p-boar.webp": "fbebe736fa70d4109cc62602d5345f6ac796563f",
+  "promo/full/illustrations/p-fox.webp": "60cc0eaeb945f94b7da208efdd4af310e13db21e",
+  "promo/full/illustrations/p-lynx.webp": "29f4fe8aa878e563d913cc879ebba09879a5e3ca",
+  "promo/full/illustrations/p-otter.webp": "ad363ff502f3921e8fc109d37a80250616572161",
+  "promo/full/illustrations/p-owl.webp": "1fa32b8d60a7d8dd1bf6ab625d47c012135b8c7f",
+  "promo/full/illustrations/p-rat.webp": "3d0a435acb31e069c9b63f924055969cdd44999c",
+  "promo/full/illustrations/p-spider.webp": "f3cf3959615b04b6e132d6e70546973595fb09db",
+  "promo/full/illustrations/p-viper.webp": "0f8174983d6d6ee4dc038a53f5d4466416882615",
+  "promo/full/illustrations/p-hedgehog.webp": "bc268694ec9b35bfa0f94f2209816053e280b71f",
+  "promo/full/illustrations/p-wisp.webp": "e7887995e9e95b121c0bdfbd2dc977cc6292db7e",
+  "promo/full/illustrations/p-griffin.webp": "a9a378eb375d5776c7ebd41460f888ebd46cd14a",
+  "promo/full/illustrations/p-dragon.webp": "ec812cbf2533f23289bb8add99d32c62d860b169",
+  "promo/full/illustrations/p-phoenix.webp": "5d90268788bf086bc84e7d0c88962f7e93936c2e",
+  "art/monsters/bear.webp": "2f40581cf276e41ee97b25b54a7b6c3e18a74b8a",
+  "art/monsters/pike.webp": "a5a1b051d07bc435ef871ccf072d21f48dd05afd",
+  "art/monsters/fox.webp": "41eb4fd0eabcaf1f897a2792b5090c3794a5daac",
+  "art/monsters/badger.webp": "5f0037c28de7ccef6559194c2f48ac17615889ce",
+  "art/monsters/owl.webp": "667a13e3ded455840627eed532c8225187708215",
+  "art/monsters/otter.webp": "be63c976c013a3383e959fee9dbb9a0f43e1d50c",
+  "art/monsters/heron.webp": "243311dc33d7882056e73df86eb52ca0e3bd752f",
+  "art/monsters/elk.webp": "25ebe5fba87d976225ea18b597d674e8536fead7",
+  "art/monsters/eagle.webp": "e954217aa88c29d09e97b24556a7293696b89dcb",
+  "art/monsters/rhino.webp": "04468ad5976374ec03b60eccb6832e8fb6525c15",
+  "art/monsters/leopard.webp": "d7625aab8dc7311b6ca1ae8cb4edcfff7778a8f6",
+  "art/monsters/leech.webp": "79e9d230a93a25bc9496491d2eb23f198fafa0a1",
+  "art/monsters/mimic.webp": "5a2710ce16d550aaac38878042dae37db13a0942",
+  "art/monsters/salamander.webp": "e7ff05dba8f4b09764b9ad8cac13867e138cc3ee"
+}
+paths += list(expected)
+
 def copy(path):
     p = Path(path)
+    if p.is_file():
+        data = p.read_bytes()
+        if path not in expected or hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest() == expected[path]:
+            return path, hashlib.sha256(data).hexdigest()
     with urlopen(BASE + path, timeout=60) as response:
         data = response.read()
     if not data:
         raise ValueError(path)
+    if path in expected and hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest() != expected[path]:
+        raise ValueError('Unexpected source content: ' + path)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_bytes(data)
     return path, hashlib.sha256(data).hexdigest()
