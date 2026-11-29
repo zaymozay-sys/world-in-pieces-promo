@@ -911,7 +911,9 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
       requestAnimationFrame(fitImage);
     };
     // Берём исходный файл из src, а не браузерную уменьшенную копию currentSrc.
-    li.src = im.dataset.full || im.getAttribute("src") || im.currentSrc;
+    const previewSrc = im.getAttribute("src") || im.currentSrc;
+    li.onerror = () => { li.onerror = null; if (im.dataset.full) li.src = previewSrc; };
+    li.src = im.dataset.full || previewSrc;
     li.alt = im.alt || 'Увеличенное изображение';
     lb.classList.add('on');
     lb.setAttribute('aria-hidden', 'false');
