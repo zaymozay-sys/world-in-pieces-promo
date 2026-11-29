@@ -1,0 +1,22 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Проверка адаптивности промо</title><style>body{font:15px system-ui;background:#14101c;color:#eee;padding:16px}iframe{border:1px solid #836645;display:block;max-width:100%;height:760px}pre{white-space:pre-wrap}button{padding:10px}</style><h1>Проверка адаптивности</h1><pre id="results">Проверка...</pre><div id="frames"></div><script>
+const results=document.querySelector('#results'),out=[];
+function check(d,w,label){
+ const vw=d.documentElement.clientWidth;
+ const visible=[...d.querySelectorAll('section.wrap,.promo-extra,.promo-set,.grid,.steps,.fieldwrap,.npanel.on,.topbar')].filter(e=>e.getClientRects().length);
+ const over=visible.filter(e=>{let b=e.getBoundingClientRect();return b.left < -1 || b.right>vw+1}).map(e=>e.id||e.className);
+ const lhs=d.documentElement.scrollWidth,rhs=d.body.scrollWidth;
+ out.push({width:w,language:label,viewport:vw,html:lhs,body:rhs,overflow:over,pass:lhs<=vw+1&&rhs<=vw+1&&over.length===0});
+}
+async function run(){
+ for(const w of [320,360,390,412,768,1280]){
+  const f=document.createElement('iframe');f.style.width=w+'px';f.src='../index.html?responsive-check='+w;document.querySelector('#frames').append(f);
+  await new Promise(r=>f.onload=r);
+  const d=f.contentDocument;await new Promise(r=>setTimeout(r,350));
+  d.querySelector('#promo-ru-extra details').open=true;check(d,w,'RU expanded');
+  d.querySelector('.promo-nav-lang').click();d.querySelector('#promo-en-extra details').open=true;
+  await new Promise(r=>setTimeout(r,200));check(d,w,'EN expanded');
+  f.remove();results.textContent=JSON.stringify(out,null,2);
+ }
+ const f=document.createElement('iframe');f.style.width='390px';f.src='../index.html';document.querySelector('#frames').append(f);
+}run().catch(e=>results.textContent=String(e));
+</script></html>
