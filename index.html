@@ -225,6 +225,26 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
   .promo-extra-grid{padding:0 10px 10px;gap:10px}.promo-extra summary{padding:14px}
 }
 
+
+/* Mobile rows: equal tiles, centered partial rows, no page-level swipe. */
+@media (max-width: 900px) {
+  #promo-russian .grid.gm,#promo-english .grid.gm,
+  #promo-russian .grid.promo-icon-row,#promo-english .grid.promo-icon-row {
+    display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+    width:100%!important;max-width:100%!important;min-width:0;column-gap:var(--row-gap,10px);row-gap:var(--row-gap,10px);
+  }
+  .grid.gm>* , .grid.promo-icon-row>* {
+    flex:0 0 calc((100% - (var(--row-cols,2) - 1)*var(--row-gap,10px))/var(--row-cols,2))!important;
+    width:calc((100% - (var(--row-cols,2) - 1)*var(--row-gap,10px))/var(--row-cols,2))!important;
+    max-width:100%;min-width:0;box-sizing:border-box;
+  }
+  .grid.gm .mc img,.grid.promo-icon-row .mc img{max-width:100%;width:min(110px,100%);height:auto}
+  .grid.gm .mc,.grid.promo-icon-row .mc{overflow-wrap:anywhere}
+  .grid.g2,.grid.g3,.grid.g4,.steps,.fieldwrap,.promo-extra-grid{grid-template-columns:minmax(0,1fr)!important}
+  .promo-extra-card:last-child:nth-child(odd){display:flex;grid-column:auto}
+  .npanel.on{grid-template-columns:minmax(0,1fr)!important}
+  .promo-set-items{scroll-snap-type:x proximity;overscroll-behavior-x:contain}
+}
 </style>
 
 </head>
@@ -670,7 +690,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 <h2 class="h">Десять цветов. Сто уровней.</h2>
 <p class="lead">Сила героя, вещей, существ и ресурсов измеряется цветом: от красного до обсидианового. На каждый цвет — десять уровней. Чем выше цвет, тем опаснее путь и ценнее награда. Серебряный, золотой и обсидиановый цвета искрятся: их не спутать с жёлтым.</p>
 </div>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:14px">
+<div class="grid promo-icon-row" style="grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:14px">
 <div style="display:flex;flex-direction:column;gap:8px"><div class="sw" style="background:#d9443f"></div><span class="swl">Красный</span></div>
 <div style="display:flex;flex-direction:column;gap:8px"><div class="sw" style="background:#e8893a"></div><span class="swl">Оранжевый</span></div>
 <div style="display:flex;flex-direction:column;gap:8px"><div class="sw" style="background:#e6c443"></div><span class="swl">Жёлтый</span></div>
@@ -1004,6 +1024,28 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
     if (!lb || !lb.classList.contains('on')) return;
     if (e.key === 'Escape') closePromoImage();
   });
+})();
+</script>
+
+<script>
+(function(){
+  const rows=[...document.querySelectorAll('.grid.gm,.grid.promo-icon-row')];
+  const media=matchMedia('(max-width: 900px)');
+  function alignRows(){
+    for(const row of rows){
+      if(!media.matches){row.style.removeProperty('--row-cols');row.style.removeProperty('--row-gap');continue;}
+      const width=row.clientWidth;if(!width)continue;
+      const gap=width<350?8:12,minimum=row.classList.contains('promo-icon-row')?88:130;
+      const cols=Math.max(1,Math.floor((width+gap)/(minimum+gap)));
+      row.style.setProperty('--row-cols',String(Math.min(cols,row.children.length||1)));
+      row.style.setProperty('--row-gap',gap+'px');
+    }
+  }
+  if('ResizeObserver' in window){const observer=new ResizeObserver(alignRows);rows.forEach(row=>observer.observe(row));}
+  window.addEventListener('resize',alignRows,{passive:true});
+  window.addEventListener('load',alignRows);
+  document.querySelectorAll('.promo-nav-lang,.promo-language-switch').forEach(el=>el.addEventListener('click',()=>requestAnimationFrame(alignRows)));
+  alignRows();
 })();
 </script>
 </body>
