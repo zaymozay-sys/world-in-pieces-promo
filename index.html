@@ -103,7 +103,7 @@ html.js .rv.in{opacity:1;transform:none}
 .shot img,.bc img.bgi{cursor:zoom-in}
 .fieldwrap{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:20px;align-items:end}
 .fieldleft{display:flex;flex-direction:column;gap:32px;min-width:0}
-@media(max-width:900px){.fieldwrap{grid-template-columns:minmax(0,1fr)}.fieldwrap>.shot{max-width:390px;margin:0 auto}}
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){.fieldwrap{grid-template-columns:minmax(0,1fr)}.fieldwrap>.shot{max-width:390px;margin:0 auto}}
 img{display:block}
 
 /* Полные комплекты: одна горизонтальная строка предметов на компьютере */
@@ -115,7 +115,7 @@ img{display:block}
 .promo-set-item{flex:1 1 0;min-width:0;margin:0;text-align:center}
 .promo-set-item img{display:block;width:100%;aspect-ratio:1;object-fit:contain;border-radius:8px;background:#0e0d15;border:1px solid #ffffff22;box-sizing:border-box}
 .promo-set-item figcaption{font:400 12px/1.35 'Golos Text',sans-serif;color:#d6cfdd;margin-top:8px;overflow-wrap:anywhere}
-@media(max-width:850px){.promo-set{padding:16px}.promo-set-items{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}.promo-set-item{flex:0 0 112px;scroll-snap-align:start}.promo-set-item figcaption{font-size:11px}}
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){.promo-set{padding:16px}.promo-set-items{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}.promo-set-item{flex:0 0 112px;scroll-snap-align:start}.promo-set-item figcaption{font-size:11px}}
 
 /* Не показывать старые плюсики даже при сохранённой разметке в кеше */
 .promo-zoom-plus{display:none!important}
@@ -124,7 +124,7 @@ img{display:block}
 html,body{max-width:100%;overflow-x:clip}
 body>div:not(.lb){max-width:100%;box-sizing:border-box}
 .wrap,.sec,.grid,.promo-sets,.promo-set{min-width:0}
-@media(max-width:700px){.wrap{width:100%;padding-left:clamp(12px,3vw,20px);padding-right:clamp(12px,3vw,20px)}.grid{min-width:0}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){.wrap{width:100%;padding-left:clamp(12px,3vw,20px);padding-right:clamp(12px,3vw,20px)}.grid{min-width:0}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
 /* Просмотр без изменения разметки и прокрутки страницы */
 .promo-zoomable{cursor:zoom-in}
 .lb{position:fixed!important;inset:0!important;z-index:99999!important;display:none!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;width:100%;height:100%;padding:18px!important;background:#000;overflow:hidden}
@@ -150,7 +150,7 @@ body>div:not(.lb){max-width:100%;box-sizing:border-box}
 
 /* Промо: навигация и читаемость, без изменений игрового интерфейса. */
 html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!important} .topbar{transform:none!important;background:rgba(20,16,28,.96);border-color:#856840} .topbar .in{max-width:1440px;gap:12px;flex-wrap:wrap}.topbar b{white-space:nowrap}.topbar .play-btn{white-space:nowrap}.promo-nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.promo-nav a,.promo-nav-lang,.promo-secondary{font:600 13px 'Golos Text',system-ui,sans-serif;color:#e5cca0;text-decoration:none;border:1px solid transparent;border-radius:8px;padding:8px 10px;white-space:nowrap;background:transparent;cursor:pointer}.promo-nav a:hover,.promo-nav a:focus-visible,.promo-nav-lang,.promo-secondary{border-color:#8f7044;background:#2b2033}.promo-nav-lang{margin-left:auto}.promo-primary{font-size:24px!important}.promo-secondary{font-size:15px} #promo-russian,#promo-english{padding-top:56px!important}.promo-en-cover{position:relative;margin-bottom:12px}.promo-en-cover img{width:100%;height:clamp(210px,40vw,480px);object-fit:cover;object-position:center 22%;display:block}.promo-en-cover:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#14101c);pointer-events:none}.shot{margin:0;border-color:#755d3f;box-shadow:0 12px 28px #08060e50}.shot img{display:block;object-fit:contain;background:#100d17}.shot figcaption{flex:1;padding:14px 18px}.shot figcaption b{color:#f3d69d}.promo-gallery-note{color:#d7c5a3;text-align:center;font-size:14px} #promo-english section{margin-top:clamp(38px,6vw,72px)!important} #promo-english section:first-of-type{margin-top:0!important} #promo-english .shot{margin-inline:auto!important;width:100%} .rv{opacity:1!important;transform:none!important}.promo-zoomable:focus-visible{outline:2px solid #ebc77e;outline-offset:2px}.sec{gap:clamp(18px,3vw,30px)}.head .lead{max-width:76ch}.head .h{color:#fff2da}.topbar .play-btn{font-size:16px!important}.promo-nav a:focus-visible,.promo-nav-lang:focus-visible{outline:2px solid #e4bd62}.fieldwrap{align-items:start}
-@media(max-width:900px){html{scroll-padding-top:130px}.topbar .in{padding:6px 12px;gap:5px}.topbar #promo-nav-ru,.topbar #promo-nav-en{order:4;flex:0 0 100%;min-width:0;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#b79855 transparent}.promo-nav{flex-wrap:nowrap;width:max-content}.promo-nav a{padding:6px 9px;font-size:12px}.topbar b{font-size:20px}.topbar .play-btn{padding:2px 10px!important;border-width:10px 22px!important;border-image-width:10px 22px!important}.promo-nav-lang{padding:5px 8px}#promo-russian,#promo-english{padding-top:95px!important}.shot figcaption{padding:12px 14px}.shot figcaption b{font-size:22px}.promo-primary{font-size:20px!important}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){html{scroll-padding-top:130px}.topbar .in{padding:6px 12px;gap:5px}.topbar #promo-nav-ru,.topbar #promo-nav-en{order:4;flex:0 0 100%;min-width:0;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#b79855 transparent}.promo-nav{flex-wrap:nowrap;width:max-content}.promo-nav a{padding:6px 9px;font-size:12px}.topbar b{font-size:20px}.topbar .play-btn{padding:2px 10px!important;border-width:10px 22px!important;border-image-width:10px 22px!important}.promo-nav-lang{padding:5px 8px}#promo-russian,#promo-english{padding-top:95px!important}.shot figcaption{padding:12px 14px}.shot figcaption b{font-size:22px}.promo-primary{font-size:20px!important}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .play-btn:hover,.play-btn:active{transform:none;filter:drop-shadow(0 10px 22px rgba(0,0,0,.6)) drop-shadow(0 0 28px rgba(232,194,106,.28));text-decoration:none;background:none}.play-btn:focus-visible{outline:2px solid #e4bd62;outline-offset:3px} #promo-english section:first-of-type{margin-top:0!important}
 
 /* Collapsible additional game features */
@@ -163,13 +163,13 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 #promo-russian .wrap img,#promo-english .wrap img{max-width:100%}
 #promo-russian .grid>*,#promo-english .grid>*,.fieldwrap>*,.npanel>*,.npc>div,.promo-extra-card>div,.step>div{min-width:0;max-width:100%}
 .promo-extra{width:100%;min-width:0}.promo-extra-title{min-width:0;overflow-wrap:anywhere}.promo-extra-card{display:flex;flex-direction:column;gap:12px;min-width:0;padding:0!important}.promo-extra-card img{display:block;width:100%;height:clamp(130px,22vw,220px);object-fit:contain;background:#100d17;border-bottom:1px solid #493b53}.promo-extra-card>.promo-extra-copy{padding:0 18px 18px}.promo-extra-card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.promo-extra-card:last-child:nth-child(odd)>.promo-extra-copy{padding:18px}
-@media(max-width:900px){
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){
  #topbar .in{width:100%;max-width:100%;min-width:0}
  #topbar #promo-nav-ru,#topbar #promo-nav-en{flex:0 0 100%;width:100%;max-width:100%;min-width:0;overflow-x:auto}
  #topbar .promo-nav{width:max-content;max-width:none}
  .fieldwrap>.shot{width:100%;max-width:390px}
 }
-@media(max-width:700px){
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){
  #promo-russian .wrap,#promo-english .wrap{width:100%;max-width:100%;padding-inline:clamp(12px,3.5vw,20px)}
  #promo-russian .sec,#promo-english .sec{align-items:stretch}
  .g2,.g3,.g4,.npanel,.steps,.fieldwrap,.gb{grid-template-columns:minmax(0,1fr)!important}
@@ -191,7 +191,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 
 
 /* Mobile viewport contract: all content stays within equal left/right gutters. */
-@media (max-width: 900px) {
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px) {
   html { width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none;-webkit-text-size-adjust:100%;text-size-adjust:100%; }
   body {width:100%;max-width:100%;min-width:0;margin:0;overflow-x:hidden;overscroll-behavior-x:none;}
   #promo-russian,#promo-english,#promo-russian>div {width:100%;max-width:100%;min-width:0;contain:inline-size;overflow-x:clip;}
@@ -227,7 +227,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 
 
 /* Mobile rows: equal tiles, centered partial rows, no page-level swipe. */
-@media (max-width: 900px) {
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px) {
   #promo-russian .grid.gm,#promo-english .grid.gm,
   #promo-russian .grid.promo-icon-row,#promo-english .grid.promo-icon-row {
     display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
@@ -247,7 +247,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 }
 
 /* Phone layout: single continuous column, the original edge-aligned reading experience. */
-@media (max-width: 700px){
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){
  #promo-russian .wrap,#promo-english .wrap{width:100%;max-width:100%;margin-inline:0;padding-inline:12px}
  #promo-russian .grid,#promo-english .grid,#promo-russian .grid.gm,#promo-english .grid.gm,#promo-russian .grid.promo-icon-row,#promo-english .grid.promo-icon-row,.steps,.npanel.on,.fieldwrap,.promo-extra-grid{
  display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;justify-content:stretch!important;align-items:stretch!important;width:100%!important;max-width:100%!important;gap:12px!important;margin-inline:0!important;
@@ -265,6 +265,14 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
  .elx{grid-template-columns:minmax(0,1fr)!important;gap:8px}
  .elx figure{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:9px;text-align:left;padding:8px 12px;background:#1d1729;border:1px solid #2f2742;border-radius:12px;font-size:13px}
  .elx figure br{display:none}.elx figure .fr{width:52px;height:52px;max-width:52px}
+}
+/* Touch browsers can expose a desktop-sized viewport. Keep phone cards in one column regardless. */
+@media (max-width: 1100px), (hover: none) and (pointer: coarse), (max-device-width: 700px){
+ #promo-russian .grid,#promo-english .grid{grid-template-columns:minmax(0,1fr)!important}
+ #promo-russian .grid .shot,#promo-english .grid .shot{width:100%!important;max-width:none!important}
+ #topbar .in{display:flex;flex-wrap:wrap!important}
+ #topbar #promo-nav-ru,#topbar #promo-nav-en{order:4;flex:0 0 100%!important;width:100%;overflow-x:auto}
+ #promo-russian .sec,#promo-english .sec{align-items:stretch}
 }
 </style>
 
@@ -1051,7 +1059,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 <script>
 (function(){
   const rows=[...document.querySelectorAll('.grid.gm,.grid.promo-icon-row')];
-  const media=matchMedia('(min-width: 701px) and (max-width: 900px)');
+  const media=matchMedia('(min-width: 1101px) and (max-width: 1100px)');
   function alignRows(){
     for(const row of rows){
       if(!media.matches){row.style.removeProperty('--row-cols');row.style.removeProperty('--row-gap');continue;}
