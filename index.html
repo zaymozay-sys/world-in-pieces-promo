@@ -1056,26 +1056,6 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 })();
 </script>
 
-<script>
-(function(){
-  const rows=[...document.querySelectorAll('.grid.gm,.grid.promo-icon-row')];
-  const media=matchMedia('(min-width: 1101px) and (max-width: 1100px)');
-  function alignRows(){
-    for(const row of rows){
-      if(!media.matches){row.style.removeProperty('--row-cols');row.style.removeProperty('--row-gap');continue;}
-      const width=row.clientWidth;if(!width)continue;
-      const gap=width<350?8:12,minimum=row.classList.contains('promo-icon-row')?88:130;
-      const cols=Math.max(1,Math.floor((width+gap)/(minimum+gap)));
-      row.style.setProperty('--row-cols',String(Math.min(cols,row.children.length||1)));
-      row.style.setProperty('--row-gap',gap+'px');
-    }
-  }
-  if('ResizeObserver' in window){const observer=new ResizeObserver(alignRows);rows.forEach(row=>observer.observe(row));}
-  window.addEventListener('resize',alignRows,{passive:true});
-  window.addEventListener('load',alignRows);
-  document.querySelectorAll('.promo-nav-lang,.promo-language-switch').forEach(el=>el.addEventListener('click',()=>requestAnimationFrame(alignRows)));
-  alignRows();
-})();
-</script>
+
 </body>
 </html>
