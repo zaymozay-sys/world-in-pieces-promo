@@ -1,0 +1,48 @@
+name: Проверка мобильной вёрстки
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', '.github/workflows/mobile-layout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Установить браузер
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Проверить опубликованное промо
+        run: |
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          url = 'https://zaymozay-sys.github.io/world-in-pieces-promo/'
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for width, touch in [(320,True),(390,True),(412,True),(980,True),(1024,False)]:
+                  page = browser.new_page(viewport={"width":width,"height":800},has_touch=touch,is_mobile=touch)
+                  for attempt in range(18):
+                      page.goto(url+'?mobile-check='+str(time.time_ns()),wait_until="domcontentloaded")
+                      if page.locator('style').first.text_content().find('Touch browsers can expose') >= 0:
+                          break
+                      time.sleep(5)
+                  else:
+                      raise AssertionError("Latest CSS not deployed")
+                  for lang in ('ru','en'):
+                      if lang == 'en':
+                          page.locator('.promo-nav-lang').first.click()
+                      data = page.evaluate("""() => {
+                          const visible = x => x.getClientRects().length && x.clientWidth > 0;
+                          const grids = [...document.querySelectorAll('#promo-russian .grid,#promo-english .grid')].filter(visible);
+                          return {viewport:document.documentElement.clientWidth, scroll:document.documentElement.scrollWidth,
+                            grids:grids.length, multi:grids.filter(g=>getComputedStyle(g).gridTemplateColumns.trim().split(/\\s+/).length!==1).map(g=>g.className)};
+                      }""")
+                      print(width, touch, lang, data, flush=True)
+                      assert data['grids'] > 0 and data['scroll'] <= data['viewport'] and not data['multi'], data
+                  page.close()
+              browser.close()
+          PY
