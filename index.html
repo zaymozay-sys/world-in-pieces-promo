@@ -245,6 +245,27 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
   .npanel.on{grid-template-columns:minmax(0,1fr)!important}
   .promo-set-items{scroll-snap-type:x proximity;overscroll-behavior-x:contain}
 }
+
+/* Phone layout: single continuous column, the original edge-aligned reading experience. */
+@media (max-width: 700px){
+ #promo-russian .wrap,#promo-english .wrap{width:100%;max-width:100%;margin-inline:0;padding-inline:12px}
+ #promo-russian .grid,#promo-english .grid,#promo-russian .grid.gm,#promo-english .grid.gm,#promo-russian .grid.promo-icon-row,#promo-english .grid.promo-icon-row,.steps,.npanel.on,.fieldwrap,.promo-extra-grid{
+ display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;justify-content:stretch!important;align-items:stretch!important;width:100%!important;max-width:100%!important;gap:12px!important;margin-inline:0!important;
+ }
+ #promo-russian .grid>*,#promo-english .grid>*,.steps>*,.npanel.on>*,.fieldwrap>*,.promo-extra-grid>*{
+ width:100%!important;max-width:100%!important;min-width:0!important;margin-inline:0!important;flex:none!important;grid-column:auto!important;
+ }
+ #promo-russian .grid.gm .mc,#promo-english .grid.gm .mc,#promo-russian .grid.promo-icon-row .mc,#promo-english .grid.promo-icon-row .mc{
+ min-height:116px;align-items:center;justify-content:center;gap:6px;padding:12px;
+ }
+ .grid.gm .mc img,.grid.promo-icon-row .mc img{width:min(144px,100%)!important;max-width:144px!important;height:auto}
+ .promo-extra-card:last-child:nth-child(odd){display:flex!important;grid-column:auto!important}
+ .promo-set-items{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;max-width:100%}
+ .promo-set-item{flex:0 0 112px!important;width:112px!important}
+ .elx{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .elx figure{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:9px;text-align:left;padding:8px 12px;background:#1d1729;border:1px solid #2f2742;border-radius:12px;font-size:13px}
+ .elx figure br{display:none}.elx figure .fr{width:52px;height:52px;max-width:52px}
+}
 </style>
 
 </head>
@@ -1030,7 +1051,7 @@ html{scroll-behavior:smooth;scroll-padding-top:112px} [hidden]{display:none!impo
 <script>
 (function(){
   const rows=[...document.querySelectorAll('.grid.gm,.grid.promo-icon-row')];
-  const media=matchMedia('(max-width: 900px)');
+  const media=matchMedia('(min-width: 701px) and (max-width: 900px)');
   function alignRows(){
     for(const row of rows){
       if(!media.matches){row.style.removeProperty('--row-cols');row.style.removeProperty('--row-gap');continue;}
