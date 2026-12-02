@@ -32,6 +32,11 @@ def check_image(page, image):
     lightbox = page.locator('.lb-stage img')
     assert lightbox.get_attribute('src') == expected, expected
     page.wait_for_function("() => !!document.querySelector('.lb-stage img').style.width")
+    # Small game icons can already be at the 4x limit when opened on desktop.
+    # Zoom out first so the increase is testable at every viewport.
+    initial = lightbox.evaluate('e => e.getBoundingClientRect().width')
+    page.locator('.lb-minus').click()
+    page.wait_for_function('w => document.querySelector(".lb-stage img").getBoundingClientRect().width < w', arg=initial)
     before = lightbox.evaluate('e => e.getBoundingClientRect().width')
     page.locator('.lb-plus').click()
     page.wait_for_function('w => document.querySelector(".lb-stage img").getBoundingClientRect().width > w', arg=before)
