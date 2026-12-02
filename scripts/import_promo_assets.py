@@ -4,7 +4,8 @@ from pathlib import Path
 from urllib.request import urlopen
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
-BASE = "https://raw.githubusercontent.com/zaymozay-sys/world-in-pieces/main/"
+# Historical recovery only. The game no longer owns the live promo assets.
+BASE = "https://raw.githubusercontent.com/zaymozay-sys/world-in-pieces/7f99e544b4aae03a0d18b9ba04ce9b0590c4b6bb/"
 paths = [
   "promo/btn-gold.webp",
   "promo/bg-splash-landscape.webp",

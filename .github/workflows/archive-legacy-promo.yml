@@ -1,0 +1,59 @@
+name: Archive game promo assets
+on:
+  push:
+    branches: [chore/archive-legacy-promo]
+    paths: ['.github/workflows/archive-legacy-promo.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: zaymozay-sys/world-in-pieces
+          ref: 7f99e544b4aae03a0d18b9ba04ce9b0590c4b6bb
+          path: _legacy-game
+          persist-credentials: false
+      - name: Preserve original files without overwriting live assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, json, shutil
+          root = Path('_legacy-game/promo')
+          archive = Path('archive/legacy-game-promo')
+          manifest = []
+          for file in sorted(root.rglob('*')):
+              if not file.is_file():
+                  continue
+              rel = file.relative_to(root)
+              digest = hashlib.sha256(file.read_bytes()).hexdigest()
+              live = Path('promo') / rel
+              if live.is_file() and hashlib.sha256(live.read_bytes()).hexdigest() == digest:
+                  target = live
+              else:
+                  target = archive / rel
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  if not target.exists():
+                      shutil.copyfile(file, target)
+                  assert hashlib.sha256(target.read_bytes()).hexdigest() == digest, str(target)
+              manifest.append({'original': str(Path('promo') / rel), 'preserved': str(target), 'sha256': digest})
+          assert len(manifest) == 436, len(manifest)
+          archive.mkdir(parents=True, exist_ok=True)
+          (archive / 'manifest.json').write_text(json.dumps({'source_commit':'7f99e544b4aae03a0d18b9ba04ce9b0590c4b6bb','files':manifest},indent=2,ensure_ascii=False)+'\n')
+          print('Preserved:',len(manifest),'files')
+          PY
+      - name: Save immutable archive to migration branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/legacy-game-promo
+          if ! git diff --cached --quiet; then
+            git commit -m "Preserve unique game promo assets and manifest"
+            git push origin HEAD:chore/archive-legacy-promo
+          fi

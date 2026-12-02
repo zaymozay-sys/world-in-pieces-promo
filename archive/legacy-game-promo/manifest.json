@@ -1,0 +1,2185 @@
+{
+  "source_commit": "7f99e544b4aae03a0d18b9ba04ce9b0590c4b6bb",
+  "files": [
+    {
+      "original": "promo/b-arena.webp",
+      "preserved": "promo/b-arena.webp",
+      "sha256": "d39413665893bebd64c1361fcf3a0b5cab8115e1381e14d37aeafb3fceb1cb8e"
+    },
+    {
+      "original": "promo/b-artistWorkshop.webp",
+      "preserved": "promo/b-artistWorkshop.webp",
+      "sha256": "bdfa161d490eff3409fcd1b99644f559cb9fdc63d6c0298855f13c67c6d1a02a"
+    },
+    {
+      "original": "promo/b-home.webp",
+      "preserved": "promo/b-home.webp",
+      "sha256": "cc099f1d268ca057536ae4eef0d6556691729a0a0a33dde6631c95967c42ddde"
+    },
+    {
+      "original": "promo/b-hunter.webp",
+      "preserved": "promo/b-hunter.webp",
+      "sha256": "69983397982f54b8754c90aa80605b619a49c414523dcd27a412d2149825928a"
+    },
+    {
+      "original": "promo/b-junker.webp",
+      "preserved": "promo/b-junker.webp",
+      "sha256": "3c814180b3265ddf74dfd6da57be86611717b1262e33734db91ce334c390946c"
+    },
+    {
+      "original": "promo/b-lighthouse.webp",
+      "preserved": "promo/b-lighthouse.webp",
+      "sha256": "b34289fd78c4712bfef7ba7cd21761f3406e47ba2831814c0982358774db041e"
+    },
+    {
+      "original": "promo/b-market.webp",
+      "preserved": "promo/b-market.webp",
+      "sha256": "6bd53a3ce7f5a784cc2f1fd6c0f9338c147b6c8caa228eaa17032cde1b0bccf9"
+    },
+    {
+      "original": "promo/b-mill.webp",
+      "preserved": "promo/b-mill.webp",
+      "sha256": "f0ed543323af6fc3c4b916f38b1b233b88a5b4f5f1d7690199e4da9ae13f9ce4"
+    },
+    {
+      "original": "promo/b-shop.webp",
+      "preserved": "promo/b-shop.webp",
+      "sha256": "564cf435d0e717b35f8ca77b954f65837840ab48febe53e5ee1b1bb47d409a1e"
+    },
+    {
+      "original": "promo/b-tavern.webp",
+      "preserved": "promo/b-tavern.webp",
+      "sha256": "0c15e6c0779344a2429c81279b7bde5973d1cedb95c85d7bf4048df7fde1cd79"
+    },
+    {
+      "original": "promo/b-wreck.webp",
+      "preserved": "promo/b-wreck.webp",
+      "sha256": "e38be1b02d1c97b11b32b629c4a5a6a303fa9568eaaf50384ac9c4d141ea7bea"
+    },
+    {
+      "original": "promo/basilisk.webp",
+      "preserved": "promo/basilisk.webp",
+      "sha256": "847af01929339d5f723d6b3d03967bb215cd163908c2fe43be8332b4ce517d73"
+    },
+    {
+      "original": "promo/bg-alchemist.webp",
+      "preserved": "promo/bg-alchemist.webp",
+      "sha256": "894f6b353fce2a2e05a3f5e43332c99bdf84be90e5e3d2026d1b93e2f5211475"
+    },
+    {
+      "original": "promo/bg-bank.webp",
+      "preserved": "promo/bg-bank.webp",
+      "sha256": "817898cf8c574a0eac96b3cc61cdc092b82ff090cd4e8e166ec6709d6ec66fe0"
+    },
+    {
+      "original": "promo/bg-battle.webp",
+      "preserved": "promo/bg-battle.webp",
+      "sha256": "fd9ff7d0d3ac3d64f0bfcc4b90d7df750cebbce5250380485b7f3c34556164ec"
+    },
+    {
+      "original": "promo/bg-castle.webp",
+      "preserved": "promo/bg-castle.webp",
+      "sha256": "245f63b206964769bfc7690311f4eb1832e37c14f0191a7c2f666e90bdca39b6"
+    },
+    {
+      "original": "promo/bg-forge.webp",
+      "preserved": "promo/bg-forge.webp",
+      "sha256": "edc41d8121ca1868a82201517f0b8e77b0ba2476b21f24c79cd8fe5e882ce7b8"
+    },
+    {
+      "original": "promo/bg-herocard.webp",
+      "preserved": "archive/legacy-game-promo/bg-herocard.webp",
+      "sha256": "0133463b755277afdb5a2401418bc157a7a8dd3107e4aad4de11492df5b587f7"
+    },
+    {
+      "original": "promo/bg-jeweler.webp",
+      "preserved": "promo/bg-jeweler.webp",
+      "sha256": "0deaa5ca9de8590898213ec2d7c0924bd8a79e4b4a362fa475ff7e6379ac2695"
+    },
+    {
+      "original": "promo/bg-kennel.webp",
+      "preserved": "promo/bg-kennel.webp",
+      "sha256": "415d67a91762ceaf2431c1f36cacfee91bc3e863a272ad85a4d785b39947e8dc"
+    },
+    {
+      "original": "promo/bg-library.webp",
+      "preserved": "promo/bg-library.webp",
+      "sha256": "2b099fe0be8deba97b8778a317a56e52ae2b6f570e821cd39b9a95528f793011"
+    },
+    {
+      "original": "promo/bg-lighthouse.webp",
+      "preserved": "promo/bg-lighthouse.webp",
+      "sha256": "3f813d94fbb91fd4e24794d7f7908ba878b9da6c367e617ac9fc2514c801889f"
+    },
+    {
+      "original": "promo/bg-old-mine.webp",
+      "preserved": "promo/bg-old-mine.webp",
+      "sha256": "bd59f06ffa361a5d691629b2343821486e34af986d5bdb12edd8796a5cb078cc"
+    },
+    {
+      "original": "promo/bg-splash-landscape.webp",
+      "preserved": "promo/bg-splash-landscape.webp",
+      "sha256": "204589494322b80d893d03f3ac6fce85b7559edd7adbfad6e5ed3db42576a1bd"
+    },
+    {
+      "original": "promo/bg-valor.webp",
+      "preserved": "promo/bg-valor.webp",
+      "sha256": "b2fd6595a2dd135056b409fba4c24b40c6eb15bb899d1b1c52d88dbf5400a5f3"
+    },
+    {
+      "original": "promo/btn-gold.webp",
+      "preserved": "promo/btn-gold.webp",
+      "sha256": "1b5f66a8b04a16fc3afc9861f5affa154ccccaee53b81b5ba41f450510ce0d97"
+    },
+    {
+      "original": "promo/chess-bob.webp",
+      "preserved": "promo/chess-bob.webp",
+      "sha256": "62395394b67782d4b09088daba0cf5b0c27490f31484fab86c20f0204a0b5c8f"
+    },
+    {
+      "original": "promo/dragon.webp",
+      "preserved": "promo/dragon.webp",
+      "sha256": "8641f25dcc6dceafbe5d4bc45f4b863006b887595260ae781461e2962c079bde"
+    },
+    {
+      "original": "promo/emblem-dwarf.webp",
+      "preserved": "promo/emblem-dwarf.webp",
+      "sha256": "635f7c842d15d9d35714aa90b7269ff0171e4fee5934eb74d9323578548ca846"
+    },
+    {
+      "original": "promo/emblem-elf.webp",
+      "preserved": "promo/emblem-elf.webp",
+      "sha256": "9df367f5abd3b2925aa9bc2c6c702fea9747d80f3bc0d9c56891a7e7c1141a70"
+    },
+    {
+      "original": "promo/emblem-human.webp",
+      "preserved": "promo/emblem-human.webp",
+      "sha256": "3800ba68246adb17665f71f88d941a04cfb135bf577f25ecbd6e93edcce7e0ea"
+    },
+    {
+      "original": "promo/emblem-lizard.webp",
+      "preserved": "promo/emblem-lizard.webp",
+      "sha256": "1fb7696e128732184b79ffd7cdf467ebf3313a7d4fcc42e2ff944e186fe62687"
+    },
+    {
+      "original": "promo/emerald.webp",
+      "preserved": "promo/emerald.webp",
+      "sha256": "ae79ebd014f2f5c95af1fd19c9ae1296ae6048ab683896e9b5d92b16433ae631"
+    },
+    {
+      "original": "promo/fig-boss-b1.webp",
+      "preserved": "promo/fig-boss-b1.webp",
+      "sha256": "f865c6109b32472c159f763e626854a299e7f834be62fe202aec9fa7f03ea0e5"
+    },
+    {
+      "original": "promo/fig-boss-b2.webp",
+      "preserved": "promo/fig-boss-b2.webp",
+      "sha256": "3b66e571f3b98afd388e6ab736237df9addf59a537e065a1d431ff6a47978e6b"
+    },
+    {
+      "original": "promo/fig-boss-b3.webp",
+      "preserved": "promo/fig-boss-b3.webp",
+      "sha256": "16add3caab11009afb7741c56d5b036d97405df6649138411353e33e39ccc236"
+    },
+    {
+      "original": "promo/fig-boss-b4.webp",
+      "preserved": "promo/fig-boss-b4.webp",
+      "sha256": "c7a2b9ba1f6dee78d5d683c721cfdbb4cbdbcb4868c3e055886a8421cb966b45"
+    },
+    {
+      "original": "promo/fig-boss-b5.webp",
+      "preserved": "promo/fig-boss-b5.webp",
+      "sha256": "315a62fa1def4ba7098fcf048c3174893159d9bd7a51e13e9fc4ffd23ee79e3c"
+    },
+    {
+      "original": "promo/fig-boss-z1.webp",
+      "preserved": "promo/fig-boss-z1.webp",
+      "sha256": "687488be7d275ee3fbbb06cbfbdf313cae972f5d3552ab9aa29e5f8f132c30ed"
+    },
+    {
+      "original": "promo/fig-boss-z3.webp",
+      "preserved": "promo/fig-boss-z3.webp",
+      "sha256": "cfe96b2d4662b8696899bfb254f30dbc0edd331c07ec0e30ae21c18d6f367f49"
+    },
+    {
+      "original": "promo/fig-boss-z5.webp",
+      "preserved": "promo/fig-boss-z5.webp",
+      "sha256": "940b295131bb7363e363f8e0fba2273a3b3d211a5882d05a71f8bd91dd712f19"
+    },
+    {
+      "original": "promo/fig-boss-z7.webp",
+      "preserved": "promo/fig-boss-z7.webp",
+      "sha256": "6e3ab783c5146cc7193f8c0499bc00b71f74298503b269bcbbfb19c391c606ae"
+    },
+    {
+      "original": "promo/fig-boss-z9.webp",
+      "preserved": "promo/fig-boss-z9.webp",
+      "sha256": "87212f6bac7d055eb63b8f616037005c6fa5fa0553781c01eaab851bcd778d1d"
+    },
+    {
+      "original": "promo/fig-hero-dwarf-f.webp",
+      "preserved": "promo/fig-hero-dwarf-f.webp",
+      "sha256": "3abf3133c6fc690f64537eaff1df267754a048d3b591f92c9034817b8dcb941b"
+    },
+    {
+      "original": "promo/fig-hero-dwarf-m.webp",
+      "preserved": "promo/fig-hero-dwarf-m.webp",
+      "sha256": "4ad8b418f84bf42e211222870798b311c1ce5cb5e0b828832105ac4e19e258b7"
+    },
+    {
+      "original": "promo/fig-hero-elf-f.webp",
+      "preserved": "promo/fig-hero-elf-f.webp",
+      "sha256": "0ed3dedf6b33cb25a0d240c1f71df4f34cd671fa6a0b67ebc5d58dceafcc50ad"
+    },
+    {
+      "original": "promo/fig-hero-elf-m.webp",
+      "preserved": "promo/fig-hero-elf-m.webp",
+      "sha256": "87db5ac80082282ca46712c30bacde9f0f4027b096c34ecc8b762fcc425ccc82"
+    },
+    {
+      "original": "promo/fig-hero-human-f.webp",
+      "preserved": "promo/fig-hero-human-f.webp",
+      "sha256": "9f963eb7c139dcdda66ed7ce4f56005ea7dec02fa011a25f1330d96be7e99228"
+    },
+    {
+      "original": "promo/fig-hero-human-m.webp",
+      "preserved": "promo/fig-hero-human-m.webp",
+      "sha256": "18998c3568b2ea6d8d4b24b475ed30fbb3904e65ec5ee5327b8fad8c46682b28"
+    },
+    {
+      "original": "promo/fig-hero-lizard-f.webp",
+      "preserved": "promo/fig-hero-lizard-f.webp",
+      "sha256": "ff24cc902b7cddc55bb9df186086afec546e0966eb4ef8a2d47de13731408bae"
+    },
+    {
+      "original": "promo/fig-hero-lizard-m.webp",
+      "preserved": "promo/fig-hero-lizard-m.webp",
+      "sha256": "1f0d03297c8e582a9f496a71550abe5390be312700b2f24c1f6214ce19d1a1f0"
+    },
+    {
+      "original": "promo/full/illustrations/b-arena.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-arena.webp",
+      "sha256": "d573ee7a5a1349b91502a79623386f4f67b6fb780ec62fb222f2bda238ba2e1e"
+    },
+    {
+      "original": "promo/full/illustrations/b-artistWorkshop.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-artistWorkshop.webp",
+      "sha256": "0ec33758bf2b395226e7af51b690fd3bc8f8f6c3466aa63b1e26c2434b2372c2"
+    },
+    {
+      "original": "promo/full/illustrations/b-lighthouse.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-lighthouse.webp",
+      "sha256": "36b1a74a4ae58ba04d1f0e1b475850bd9ada79c34eb535185074cdc72441b778"
+    },
+    {
+      "original": "promo/full/illustrations/b-mill.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-mill.webp",
+      "sha256": "ff1577a2c7b480f9b563dce21cc27198f3d9eed4850d05a413c21029b3f323f5"
+    },
+    {
+      "original": "promo/full/illustrations/b-tavern.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-tavern.webp",
+      "sha256": "93d9fbe40e160c25f184970cef95bee3ccb5cdd7ed69518bb1af9900331c25ef"
+    },
+    {
+      "original": "promo/full/illustrations/b-wreck.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/b-wreck.webp",
+      "sha256": "4db48811a6be2fd4659adab57d3d9a06c1480c7d203ebc0fc1c6960faa87c8fd"
+    },
+    {
+      "original": "promo/full/illustrations/bg-battle.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/bg-battle.webp",
+      "sha256": "79650df97bf97d7ae2f0bcb4c880b17708472d421cbb151f383e1268f4e99182"
+    },
+    {
+      "original": "promo/full/illustrations/bg-splash-landscape.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/bg-splash-landscape.webp",
+      "sha256": "378403b4645859c7305a413d5fa500e65e868309354b293f74a0ea827a7562a4"
+    },
+    {
+      "original": "promo/full/illustrations/emblem-dwarf.webp",
+      "preserved": "promo/full/illustrations/emblem-dwarf.webp",
+      "sha256": "84542d9cf21652122c53c7fa5ff6c2b53ff80f5a5b0d1defade30d93d75eba1e"
+    },
+    {
+      "original": "promo/full/illustrations/emblem-elf.webp",
+      "preserved": "promo/full/illustrations/emblem-elf.webp",
+      "sha256": "475628059c082c8e093ed6984c3aef96dbd4624fd44b19109d3cf5a48f5c3c25"
+    },
+    {
+      "original": "promo/full/illustrations/emblem-human.webp",
+      "preserved": "promo/full/illustrations/emblem-human.webp",
+      "sha256": "10d98377c853d4aa4624880f4a4fa377595fa369e3f5cd6f58cfe4a0bd12fdeb"
+    },
+    {
+      "original": "promo/full/illustrations/emblem-lizard.webp",
+      "preserved": "promo/full/illustrations/emblem-lizard.webp",
+      "sha256": "f425c569a1174dc69bae6568c5565a7421a0337088a264953830c796783e2a35"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-dwarf-f.webp",
+      "preserved": "promo/full/illustrations/fig-hero-dwarf-f.webp",
+      "sha256": "20ceb5132a22a9adad250ab2f4794ee01c0e4fffafab8513f1675a69f791baf2"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-dwarf-m.webp",
+      "preserved": "promo/full/illustrations/fig-hero-dwarf-m.webp",
+      "sha256": "864643ff781deb35964090c4a079b634415325970522ad3cf34097c44f80421f"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-elf-f.webp",
+      "preserved": "promo/full/illustrations/fig-hero-elf-f.webp",
+      "sha256": "c77a9a23e2f5d418f72b8f606b9a8e71cd556a6d0e2f27c5fda9915f0c5dc616"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-elf-m.webp",
+      "preserved": "promo/full/illustrations/fig-hero-elf-m.webp",
+      "sha256": "c228d49e8e2b58df8b59e059b2aef45ae2b02eda33210ce42b79b2f37dffacab"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-human-f.webp",
+      "preserved": "promo/full/illustrations/fig-hero-human-f.webp",
+      "sha256": "715c150614dc5e3f833ab41660827bf59d4415c6544336e41b034f6977413597"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-human-m.webp",
+      "preserved": "promo/full/illustrations/fig-hero-human-m.webp",
+      "sha256": "d45665872151a83739852d16e6821af6744f86fd007029785c302dce535ec485"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-lizard-f.webp",
+      "preserved": "promo/full/illustrations/fig-hero-lizard-f.webp",
+      "sha256": "5801258470bf4e518057a801e891bbf4a68d06d4b3b7b0381bc71892ce45738b"
+    },
+    {
+      "original": "promo/full/illustrations/fig-hero-lizard-m.webp",
+      "preserved": "promo/full/illustrations/fig-hero-lizard-m.webp",
+      "sha256": "311a822357b701267c52148ca5223f3aa68c2f12f5d1646ca290e73c51d1fb92"
+    },
+    {
+      "original": "promo/full/illustrations/m-badger.webp",
+      "preserved": "promo/full/illustrations/m-badger.webp",
+      "sha256": "73b8d81570066fc333b1b8ca34ef0d143336c020e385d5cec5599741c5f60c17"
+    },
+    {
+      "original": "promo/full/illustrations/m-bear.webp",
+      "preserved": "promo/full/illustrations/m-bear.webp",
+      "sha256": "85277078186fa46bfe0e2269b756fe920adb7a3c8df0b04d4ded605fb80b8b26"
+    },
+    {
+      "original": "promo/full/illustrations/m-berserk.webp",
+      "preserved": "promo/full/illustrations/m-berserk.webp",
+      "sha256": "5a4a6444ab8f9cac859489eab7bfc6fd328e3eaed857109f11bc9d108ade749c"
+    },
+    {
+      "original": "promo/full/illustrations/m-boar.webp",
+      "preserved": "promo/full/illustrations/m-boar.webp",
+      "sha256": "0d0e812d16f3d751f1647acd99ca33dbac465cb951f03f966f292abc9034fe60"
+    },
+    {
+      "original": "promo/full/illustrations/m-eagle.webp",
+      "preserved": "promo/full/illustrations/m-eagle.webp",
+      "sha256": "3dfadc2b0ca436bcad48442b01ed23a9a0bde6c073d38ab86110764b24fb5802"
+    },
+    {
+      "original": "promo/full/illustrations/m-elk.webp",
+      "preserved": "promo/full/illustrations/m-elk.webp",
+      "sha256": "8662640c0d48d8b0479cea2295b1d9ddbc636c43302ca76f4ac4ed7f20a8ba1d"
+    },
+    {
+      "original": "promo/full/illustrations/m-fox.webp",
+      "preserved": "promo/full/illustrations/m-fox.webp",
+      "sha256": "ae6af9d9d34d2de259d2b45aefb57e19ab68cb17d81dc6d10ff4ee62b658462f"
+    },
+    {
+      "original": "promo/full/illustrations/m-heron.webp",
+      "preserved": "promo/full/illustrations/m-heron.webp",
+      "sha256": "cc17cdd96a754c27af5e31630d74390ff8352053411ed48a2e763f6a50812e96"
+    },
+    {
+      "original": "promo/full/illustrations/m-leech.webp",
+      "preserved": "promo/full/illustrations/m-leech.webp",
+      "sha256": "31fce864d7f6c01775208b9b7e90ddce923e21faa5726ba283a026261adc9572"
+    },
+    {
+      "original": "promo/full/illustrations/m-leopard.webp",
+      "preserved": "promo/full/illustrations/m-leopard.webp",
+      "sha256": "61cd1e741e0f5addff29a8ca5fe52bad1e5f158936979d0a90be35d97f5a6c43"
+    },
+    {
+      "original": "promo/full/illustrations/m-lynx.webp",
+      "preserved": "promo/full/illustrations/m-lynx.webp",
+      "sha256": "96b777ee446e20609d92790e9dd3bfad147619e970d37264b0df5375f1219ea5"
+    },
+    {
+      "original": "promo/full/illustrations/m-mimic.webp",
+      "preserved": "promo/full/illustrations/m-mimic.webp",
+      "sha256": "ff9fa377afb21328f600f38bdb2a6029294c61cf46fade4748073b91fbbd5cfe"
+    },
+    {
+      "original": "promo/full/illustrations/m-moonmoth.webp",
+      "preserved": "promo/full/illustrations/m-moonmoth.webp",
+      "sha256": "d4816d44c98dd60915d5eb7d4097127cae485a5b424974f1fdee7d4516d31500"
+    },
+    {
+      "original": "promo/full/illustrations/m-otter.webp",
+      "preserved": "promo/full/illustrations/m-otter.webp",
+      "sha256": "a69effc28c67ebac6d8553bd5c013dc2de71a5b5d725777ba460541bb41232fe"
+    },
+    {
+      "original": "promo/full/illustrations/m-owl.webp",
+      "preserved": "promo/full/illustrations/m-owl.webp",
+      "sha256": "5b6544b85ced8e38901d333e40930ba133dd3c39e37943212deca2da91773a71"
+    },
+    {
+      "original": "promo/full/illustrations/m-pike.webp",
+      "preserved": "promo/full/illustrations/m-pike.webp",
+      "sha256": "447ae318f0259d0760c3a881ebb9b14d058fefaafe1a2a8ff4bbfde262c6dab0"
+    },
+    {
+      "original": "promo/full/illustrations/m-rat.webp",
+      "preserved": "promo/full/illustrations/m-rat.webp",
+      "sha256": "05de8d638d81bfd988093fa92792e92354dc5362d4224d8a7d77100e4f273cb8"
+    },
+    {
+      "original": "promo/full/illustrations/m-rhino.webp",
+      "preserved": "promo/full/illustrations/m-rhino.webp",
+      "sha256": "45be18c919d905c53fefda3bcc9e5313cb904d58e04077686daad782f970ab70"
+    },
+    {
+      "original": "promo/full/illustrations/m-salamander.webp",
+      "preserved": "promo/full/illustrations/m-salamander.webp",
+      "sha256": "aeb240ba04e4a0d08b3864e9f9fae14e0fa2652de1b67e0cb3e9dbaf6e1e27c3"
+    },
+    {
+      "original": "promo/full/illustrations/m-wolf.webp",
+      "preserved": "promo/full/illustrations/m-wolf.webp",
+      "sha256": "94ae724573d72ba2279df43796997ea925789a0fc7e6dc654484d767809a96bf"
+    },
+    {
+      "original": "promo/full/illustrations/n-alchemist.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-alchemist.webp",
+      "sha256": "bbb31f1972f3dbc89b3930b5bf8c8286d7aef686c544fa1ec51d1d5fbcc8cbb6"
+    },
+    {
+      "original": "promo/full/illustrations/n-beaver-library.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-beaver-library.webp",
+      "sha256": "91239a73b35406dfd699873d36db4e732f799e8957259f38523ac345cb3b5dad"
+    },
+    {
+      "original": "promo/full/illustrations/n-crane-artist.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-crane-artist.webp",
+      "sha256": "ec346f99ad39e1779bd2a719a7f57180dbb7a9f2595e540fff7ab8e89a6eafc3"
+    },
+    {
+      "original": "promo/full/illustrations/n-goblin-tavern.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-goblin-tavern.webp",
+      "sha256": "325fd4003757548380ca6f153b149233dd34981e047cef71d6056e58eed85f1f"
+    },
+    {
+      "original": "promo/full/illustrations/n-junker.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-junker.webp",
+      "sha256": "186bb4c64a9a12e9e28c6fb02a98d04feedcd3c1f6606a1b7163dfb226b200ed"
+    },
+    {
+      "original": "promo/full/illustrations/n-kennel-keeper.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-kennel-keeper.webp",
+      "sha256": "057f237c48337d3c578de0bd773b57ad10aa3a9792a2fef1a96ab37e6f6a3e22"
+    },
+    {
+      "original": "promo/full/illustrations/n-merchant.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-merchant.webp",
+      "sha256": "8c959a0a6f28f5191ad4ac7aeb208834ad41a18be9e1cbf3fc88f00345128849"
+    },
+    {
+      "original": "promo/full/illustrations/n-mouse-mill.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-mouse-mill.webp",
+      "sha256": "779b12b125ac0bb4ed76f3efc10f315d21e0123042b24df4dab67fc4cdc960b3"
+    },
+    {
+      "original": "promo/full/illustrations/n-seal-lighthouse.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/n-seal-lighthouse.webp",
+      "sha256": "06857c6742bd1650a1c7f5cf6ccd04c39a4fbed15f48b0b70b85c06243599983"
+    },
+    {
+      "original": "promo/full/illustrations/p-bear.webp",
+      "preserved": "promo/full/illustrations/p-bear.webp",
+      "sha256": "88e84cd5fa0937e0961b2c7c7c2fc851d20a783acfe9ed196430aeb885e50cfd"
+    },
+    {
+      "original": "promo/full/illustrations/p-boar.webp",
+      "preserved": "promo/full/illustrations/p-boar.webp",
+      "sha256": "8a3c0e716f8745d148dfe32551436f6bb72c40072cea8c6627ff3d60c446e512"
+    },
+    {
+      "original": "promo/full/illustrations/p-cat.webp",
+      "preserved": "promo/full/illustrations/p-cat.webp",
+      "sha256": "201d219d4881c5df7bc4b10bc810a411ec83ceb12d72c033c033287bb297162e"
+    },
+    {
+      "original": "promo/full/illustrations/p-dog.webp",
+      "preserved": "promo/full/illustrations/p-dog.webp",
+      "sha256": "6f456bdb2043e2404a4cd6014e2b21f1df2e7e5b9d07c81dcd7fe3e7be191d9f"
+    },
+    {
+      "original": "promo/full/illustrations/p-dragon.webp",
+      "preserved": "promo/full/illustrations/p-dragon.webp",
+      "sha256": "ddb1e431efbdf1cba6436cd3ad5053bb13537f6f359f0bdd3eac37156258b104"
+    },
+    {
+      "original": "promo/full/illustrations/p-fox.webp",
+      "preserved": "promo/full/illustrations/p-fox.webp",
+      "sha256": "814342986315c8fe2f28ce5210e4d0e3673b2146c41e66b445e60ddf47ad21a8"
+    },
+    {
+      "original": "promo/full/illustrations/p-griffin.webp",
+      "preserved": "promo/full/illustrations/p-griffin.webp",
+      "sha256": "15d9ea481f356e8fd8d53a546b89553f71b9dcfaad4064f23df637530a90ca0d"
+    },
+    {
+      "original": "promo/full/illustrations/p-hamster.webp",
+      "preserved": "promo/full/illustrations/p-hamster.webp",
+      "sha256": "be6ea8cb4c78a7d4ef55f3e734a2875061e15a0f29c5e4d9ac0041503daaffd8"
+    },
+    {
+      "original": "promo/full/illustrations/p-hedgehog.webp",
+      "preserved": "promo/full/illustrations/p-hedgehog.webp",
+      "sha256": "c76cc5ad5e05cfa1a046fa31da78010340ba9e9508e5f794fef9e61e047c97f8"
+    },
+    {
+      "original": "promo/full/illustrations/p-lynx.webp",
+      "preserved": "promo/full/illustrations/p-lynx.webp",
+      "sha256": "da534f11b2233cbc713240cbaa71dc2640080403693aa728001f418ec75e0eeb"
+    },
+    {
+      "original": "promo/full/illustrations/p-otter.webp",
+      "preserved": "promo/full/illustrations/p-otter.webp",
+      "sha256": "d6aa4bf9639d769a7c150b442ffa1ed39c7748453280dbd2e9ebcf3c7a95bd5e"
+    },
+    {
+      "original": "promo/full/illustrations/p-owl.webp",
+      "preserved": "promo/full/illustrations/p-owl.webp",
+      "sha256": "2bcb8ea2d734f2d66fd45c9906d9767174eba6abc293672f7552ebbb4ee18ca6"
+    },
+    {
+      "original": "promo/full/illustrations/p-phoenix.webp",
+      "preserved": "promo/full/illustrations/p-phoenix.webp",
+      "sha256": "3fb98fa25dac533f7deb9b1a789d8d1bbce6762aad32534de18a49daa41ae98c"
+    },
+    {
+      "original": "promo/full/illustrations/p-rat.webp",
+      "preserved": "promo/full/illustrations/p-rat.webp",
+      "sha256": "ab4a7dcf3546e2f0f60ab9b9e55726b98951f522ef00407938a814ffeca452f0"
+    },
+    {
+      "original": "promo/full/illustrations/p-spider.webp",
+      "preserved": "promo/full/illustrations/p-spider.webp",
+      "sha256": "4aca44bb0066807ea1d55969c58f3781beec2c4fdd1c41d6fa6497b4df5b1009"
+    },
+    {
+      "original": "promo/full/illustrations/p-turtle.webp",
+      "preserved": "promo/full/illustrations/p-turtle.webp",
+      "sha256": "341b6dd014f6a89e9432f1b40e09ba24e5b4f0a2d9f23981f7b9ce32a28c1a2c"
+    },
+    {
+      "original": "promo/full/illustrations/p-viper.webp",
+      "preserved": "promo/full/illustrations/p-viper.webp",
+      "sha256": "605a7843fd1a27814447ae1f406de3b937703c680d160857f872705cad582c02"
+    },
+    {
+      "original": "promo/full/illustrations/p-wisp.webp",
+      "preserved": "promo/full/illustrations/p-wisp.webp",
+      "sha256": "4fcec9d8caf84c3efcc1b2a3a2f97ae6aee0319c711498a365f15ad90fcb7999"
+    },
+    {
+      "original": "promo/full/illustrations/p-wolf.webp",
+      "preserved": "promo/full/illustrations/p-wolf.webp",
+      "sha256": "31636680d1edc92b65db0d6636887d0dee544cf76ffb0d63efccf1b866a354d8"
+    },
+    {
+      "original": "promo/full/illustrations/r-bulwark.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-bulwark.webp",
+      "sha256": "53439bf8f6572dfbcd3560bddf1efc78f2ff6ce6cea9c1d9d036a8d3975190fd"
+    },
+    {
+      "original": "promo/full/illustrations/r-fury.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-fury.webp",
+      "sha256": "842b6404ac96c0f42abaaf2efa11ce4f154ebc03a53a237911e0304655d4df64"
+    },
+    {
+      "original": "promo/full/illustrations/r-haste.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-haste.webp",
+      "sha256": "e90cc5f436910ad214b92f02745d1171d9b2b037b81602f9db19daa1bcd89617"
+    },
+    {
+      "original": "promo/full/illustrations/r-insight.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-insight.webp",
+      "sha256": "615813dabc6990d63c34e241683af9b3f652038d1596cf463e7a5823a0e22992"
+    },
+    {
+      "original": "promo/full/illustrations/r-might.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-might.webp",
+      "sha256": "a3082cd407a5c6a3e7d60f923b9ca4b33b5f94874054604d343e864c3643a0a6"
+    },
+    {
+      "original": "promo/full/illustrations/r-thorn.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-thorn.webp",
+      "sha256": "1601048dde7b7f73b47a3febcaa78946e1cf82ea12595750ea0c3cc3e7ff8107"
+    },
+    {
+      "original": "promo/full/illustrations/r-vitality.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-vitality.webp",
+      "sha256": "a6ab7fa7756d523ade371dfd14785259c58a7f87c468bdaf1ee2a27bce491dfe"
+    },
+    {
+      "original": "promo/full/illustrations/r-ward.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/r-ward.webp",
+      "sha256": "87e4b293afa0b40dc35f7064878021988ff9924f54474c02b17168b749c4b80c"
+    },
+    {
+      "original": "promo/full/illustrations/x-bone.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-bone.webp",
+      "sha256": "396a978eef9de842c475af11e4398c6c25614e809d78c719385d7926bbcd0236"
+    },
+    {
+      "original": "promo/full/illustrations/x-chitin.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-chitin.webp",
+      "sha256": "2522fe8486468f1a155f9a09213bca3fa795a14e44784283604a700b255db7f0"
+    },
+    {
+      "original": "promo/full/illustrations/x-crystal.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-crystal.webp",
+      "sha256": "65c096268e54bba83a31304d787fe0a8666c931fd7af6549d8970b59a689bf70"
+    },
+    {
+      "original": "promo/full/illustrations/x-essence.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-essence.webp",
+      "sha256": "2432054572001202347d3b678367c755949ccfbce4cecb651076d9ada8f3786a"
+    },
+    {
+      "original": "promo/full/illustrations/x-fang.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-fang.webp",
+      "sha256": "e81bd8b2c1daca572fe7010d4935fbdd80c9434b02d580dbefa6f85eac090de2"
+    },
+    {
+      "original": "promo/full/illustrations/x-feather.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-feather.webp",
+      "sha256": "3851d0b5aac90f228de8da73a52c241729865cbc7957dfe2de1b8c78977287d6"
+    },
+    {
+      "original": "promo/full/illustrations/x-hide.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-hide.webp",
+      "sha256": "5d3e7d867e818b3d4f78fe45817847606af8c0fc7955338d92999606fb984147"
+    },
+    {
+      "original": "promo/full/illustrations/x-honey.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-honey.webp",
+      "sha256": "d736e8f926b9b61e83dfdd43237e44be5fa930b98f499951839c348611fbfbdf"
+    },
+    {
+      "original": "promo/full/illustrations/x-horn.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-horn.webp",
+      "sha256": "2ad88f0c25f94496566df0cd5fafbea5e5f810cf3681b9ae0f628450105f9a9b"
+    },
+    {
+      "original": "promo/full/illustrations/x-ore.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-ore.webp",
+      "sha256": "e149f6795ca6c052b23d0f7c14340566c342b8dfa555f1f7d0d3a3be978f9231"
+    },
+    {
+      "original": "promo/full/illustrations/x-resin.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-resin.webp",
+      "sha256": "158c9dd73f15a1937ffb6635b28d8c810e20388b6aa0892cac1bfaa2a8193ba1"
+    },
+    {
+      "original": "promo/full/illustrations/x-scrap.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-scrap.webp",
+      "sha256": "017572c07b179ac46464b61196959500037135a547183de6d3a865dfa85e7829"
+    },
+    {
+      "original": "promo/full/illustrations/x-shell.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-shell.webp",
+      "sha256": "3b289b548ff9421c5785a988de9b24b33927434c5d716961089afe0fb8e208e2"
+    },
+    {
+      "original": "promo/full/illustrations/x-silk.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-silk.webp",
+      "sha256": "68926fc9dea8ed5fd4c87df47e9c2eaa2557b06834629a28d6bf24dfaf04de5c"
+    },
+    {
+      "original": "promo/full/illustrations/x-splinter.webp",
+      "preserved": "archive/legacy-game-promo/full/illustrations/x-splinter.webp",
+      "sha256": "976a540dbbfe34e476463bdc055308ae1dff4b6e5304d1069ff6d9d1c1299d5f"
+    },
+    {
+      "original": "promo/full/items/berserk-amulet.webp",
+      "preserved": "promo/full/items/berserk-amulet.webp",
+      "sha256": "22bfbe7a626b606261de5226e723036767f023d36aead60d3294392488d6be69"
+    },
+    {
+      "original": "promo/full/items/berserk-arms.webp",
+      "preserved": "promo/full/items/berserk-arms.webp",
+      "sha256": "0d869a13c581202c5464229ff696ffc2a300455e0fdfa28d79e257a842d2d3a7"
+    },
+    {
+      "original": "promo/full/items/berserk-axe.webp",
+      "preserved": "promo/full/items/berserk-axe.webp",
+      "sha256": "69332596e8eb6e08a6cbf5d8096e3a462b4d794c4ec3e0c7c35a4c87ef818e90"
+    },
+    {
+      "original": "promo/full/items/berserk-chest.webp",
+      "preserved": "promo/full/items/berserk-chest.webp",
+      "sha256": "10bdd3244eb09f3383fea8fde8e2fc74dff3a409835be6e817428000069e703c"
+    },
+    {
+      "original": "promo/full/items/berserk-head.webp",
+      "preserved": "promo/full/items/berserk-head.webp",
+      "sha256": "456d397f1d946a4c21c5a4545a76f42d49d7143ea5d7712f2069ef51c093c7e5"
+    },
+    {
+      "original": "promo/full/items/berserk-legs.webp",
+      "preserved": "promo/full/items/berserk-legs.webp",
+      "sha256": "beac2b6e1b3d123f00d13d54f57f3128234791220fa3b74850e8e21d4f58cb72"
+    },
+    {
+      "original": "promo/full/items/crown-amulet.webp",
+      "preserved": "promo/full/items/crown-amulet.webp",
+      "sha256": "7ee0fb20e337552a12b1d8afc601a0ea1f30d7ea4d1f75351476cdc0915e7bda"
+    },
+    {
+      "original": "promo/full/items/crown-belt.webp",
+      "preserved": "promo/full/items/crown-belt.webp",
+      "sha256": "5f1b5839b5a1d75d39bea5e8e6b1d17e11c131bfb4ef8cd52850873c04a80b21"
+    },
+    {
+      "original": "promo/full/items/crown-chest.webp",
+      "preserved": "promo/full/items/crown-chest.webp",
+      "sha256": "44a0f96165b96bec73de984d8374d350bdaff3c0c7f961ed2864dc674dc5cbdf"
+    },
+    {
+      "original": "promo/full/items/crown-gloves.webp",
+      "preserved": "promo/full/items/crown-gloves.webp",
+      "sha256": "31a2e44d49d6f55a8d9d4da7f7a9e0395e760746a49e34ccc84d8d35c33c4e6b"
+    },
+    {
+      "original": "promo/full/items/crown-head.webp",
+      "preserved": "promo/full/items/crown-head.webp",
+      "sha256": "1d68773e7b257cbbb7fccac2d26da3399988f000cda4b2abdf10536007d27e12"
+    },
+    {
+      "original": "promo/full/items/crown-shield.webp",
+      "preserved": "promo/full/items/crown-shield.webp",
+      "sha256": "4dbdbf11fa184db66af81559a217954a771c8028fbd1465793b7b521ad2b2b4b"
+    },
+    {
+      "original": "promo/full/items/crown-shoulders.webp",
+      "preserved": "promo/full/items/crown-shoulders.webp",
+      "sha256": "5afe7eb3e569d3bb9be6a3f6111736a099e170a09b04355738b1674ecb145ab2"
+    },
+    {
+      "original": "promo/full/items/crown-sword.webp",
+      "preserved": "promo/full/items/crown-sword.webp",
+      "sha256": "2572b0bd0d2333533ab6cb928f21cfb1681e663a1c79d138be6001845a09adb4"
+    },
+    {
+      "original": "promo/full/items/grove-amulet.webp",
+      "preserved": "promo/full/items/grove-amulet.webp",
+      "sha256": "d89c05960dd8c3bca3d6ac1031175b9ad23bc5f3343c7ec7b96da2630c9be1bd"
+    },
+    {
+      "original": "promo/full/items/grove-belt.webp",
+      "preserved": "promo/full/items/grove-belt.webp",
+      "sha256": "62ef599f1e0e93dd58e660a565ba5c981f7ba1898b74bc2823f0652c0c643ed3"
+    },
+    {
+      "original": "promo/full/items/grove-bow.webp",
+      "preserved": "promo/full/items/grove-bow.webp",
+      "sha256": "6e5df7f4f82f86b8e34fc12ccec637795b18325670f63f401e0dbeeffee11073"
+    },
+    {
+      "original": "promo/full/items/grove-chest.webp",
+      "preserved": "promo/full/items/grove-chest.webp",
+      "sha256": "8e0737c4812e2b7f81e2c3da9b4e23454a3c384674c36d7abc9e90e05fc721a9"
+    },
+    {
+      "original": "promo/full/items/grove-gloves.webp",
+      "preserved": "promo/full/items/grove-gloves.webp",
+      "sha256": "c9103d2ac02fd9c0339653a3faf49fddb5eb173db1cfd440d24cc9d0dc7206f0"
+    },
+    {
+      "original": "promo/full/items/grove-head.webp",
+      "preserved": "promo/full/items/grove-head.webp",
+      "sha256": "494254ed2bf7bb312ac7081dba1619de6fe20fdc45df05428142dcba53df7502"
+    },
+    {
+      "original": "promo/full/items/grove-legs.webp",
+      "preserved": "promo/full/items/grove-legs.webp",
+      "sha256": "cc911fa184e9235f60b5fade3ce66ca4a4033ff07b3e721d85c03744f0dc688c"
+    },
+    {
+      "original": "promo/full/items/grove-shoulders.webp",
+      "preserved": "promo/full/items/grove-shoulders.webp",
+      "sha256": "94aeb54530497519ba20d6ee077f9302639bc3f07e3e81dc23e087fb95813570"
+    },
+    {
+      "original": "promo/full/items/guard-arms.webp",
+      "preserved": "promo/full/items/guard-arms.webp",
+      "sha256": "5dce5ae656779810f710a4e8be6d063856b1045735743e08193711bc84584889"
+    },
+    {
+      "original": "promo/full/items/guard-belt.webp",
+      "preserved": "promo/full/items/guard-belt.webp",
+      "sha256": "4964e69d6a5d49671a658da14e222ef8a93826ddd77a98179af7a87f61bef1ad"
+    },
+    {
+      "original": "promo/full/items/guard-chest.webp",
+      "preserved": "promo/full/items/guard-chest.webp",
+      "sha256": "178fd19db874985ea5858160435b226fff49428f7617d4d08c5f87a882b0c8cc"
+    },
+    {
+      "original": "promo/full/items/guard-legs.webp",
+      "preserved": "promo/full/items/guard-legs.webp",
+      "sha256": "85b8f04d2bc2df34c90a0b059462965cd96716b00cbd5f3e97aeb055cfa90911"
+    },
+    {
+      "original": "promo/full/items/guard-shield.webp",
+      "preserved": "promo/full/items/guard-shield.webp",
+      "sha256": "77ffd0a9ab78575d062fbb57fbb624636841aee5e6e7e62b8953483ac8e8d28f"
+    },
+    {
+      "original": "promo/full/items/mage-amulet.webp",
+      "preserved": "promo/full/items/mage-amulet.webp",
+      "sha256": "bcdea1505b28907a8f672abf7d94a33082cf968890ba136a83069a1e0751a176"
+    },
+    {
+      "original": "promo/full/items/mage-arms.webp",
+      "preserved": "promo/full/items/mage-arms.webp",
+      "sha256": "6098d741f95d348f06ae050d5ddbce96c7c08a0ace63c94176380e32d1ab6b75"
+    },
+    {
+      "original": "promo/full/items/mage-chest.webp",
+      "preserved": "promo/full/items/mage-chest.webp",
+      "sha256": "cc6374f1adee0dc462553a27b7d90194905f0545d453d09fed9e34f5bd779c21"
+    },
+    {
+      "original": "promo/full/items/mage-head.webp",
+      "preserved": "promo/full/items/mage-head.webp",
+      "sha256": "44705fa6792765f0390f55adbe00d8252c793023a6f67ed4cfff65de8f81fc66"
+    },
+    {
+      "original": "promo/full/items/mage-legs.webp",
+      "preserved": "promo/full/items/mage-legs.webp",
+      "sha256": "b8b17835a384c434b20ffe1c6100d0e99c4035752b51abf739515b1dbf64b462"
+    },
+    {
+      "original": "promo/full/items/mage-staff.webp",
+      "preserved": "promo/full/items/mage-staff.webp",
+      "sha256": "d1574eeda6ae353da1efc23ee415bdd6974709ebed862aa99281d58fb2d6eb3f"
+    },
+    {
+      "original": "promo/full/items/rune-arms.webp",
+      "preserved": "promo/full/items/rune-arms.webp",
+      "sha256": "a44e8b310b32fa469e85f1d5874605139a3ef66577e20c0d7aa7efe656a5018d"
+    },
+    {
+      "original": "promo/full/items/rune-belt.webp",
+      "preserved": "promo/full/items/rune-belt.webp",
+      "sha256": "0e5c01a22f2f4fb851c0052b105dd352ed12be80b0ea09cf73c3150c2cb54670"
+    },
+    {
+      "original": "promo/full/items/rune-chest.webp",
+      "preserved": "promo/full/items/rune-chest.webp",
+      "sha256": "29fcf984cdc273281bbf455fe7c384607e78c24fb8b201fbb4c08f8ad535738c"
+    },
+    {
+      "original": "promo/full/items/rune-gloves.webp",
+      "preserved": "promo/full/items/rune-gloves.webp",
+      "sha256": "0231f1e218da7e29c29d432004f1a857c79df73347121c5a89f5cf12c6bd434b"
+    },
+    {
+      "original": "promo/full/items/rune-head.webp",
+      "preserved": "promo/full/items/rune-head.webp",
+      "sha256": "a6c36d55c694375313a08b403a3e5b6599cd97cce83a1e39a2d941d166034ce7"
+    },
+    {
+      "original": "promo/full/items/rune-legs.webp",
+      "preserved": "promo/full/items/rune-legs.webp",
+      "sha256": "4c8357a2db209d6d7cd482bddcf45e6df0af8fe0c1fccca276e8dd4c92d4d13a"
+    },
+    {
+      "original": "promo/full/items/rune-shoulders.webp",
+      "preserved": "promo/full/items/rune-shoulders.webp",
+      "sha256": "45634a897e6a4fb0c70bc23db07ffb00ab948bfec28f4588111ea6b740eef266"
+    },
+    {
+      "original": "promo/full/items/scale-amulet.webp",
+      "preserved": "promo/full/items/scale-amulet.webp",
+      "sha256": "63e4c5a59f0ffbfe8adb12008a82f306f99b55e41375afdc50b2e41d39957acd"
+    },
+    {
+      "original": "promo/full/items/scale-arms.webp",
+      "preserved": "promo/full/items/scale-arms.webp",
+      "sha256": "e2c186633b13a36b0d770f4274bd9d571634f441d8319b36ddaa0d8f0755862a"
+    },
+    {
+      "original": "promo/full/items/scale-belt.webp",
+      "preserved": "promo/full/items/scale-belt.webp",
+      "sha256": "4cc5dfc97c3d66abded09bfa4bb2c6ee2ed110b585d72f172b1074a3c631df92"
+    },
+    {
+      "original": "promo/full/items/scale-blade.webp",
+      "preserved": "promo/full/items/scale-blade.webp",
+      "sha256": "3ff9d369c1025776b08d5125e898e5920c55f43f0accc93d2f003e55d21a280d"
+    },
+    {
+      "original": "promo/full/items/scale-chest.webp",
+      "preserved": "promo/full/items/scale-chest.webp",
+      "sha256": "739e3958ceaeae37cbe571883ac7e71b862a8d3b50d0d4dd91877157e5ff4aa9"
+    },
+    {
+      "original": "promo/full/items/scale-gloves.webp",
+      "preserved": "promo/full/items/scale-gloves.webp",
+      "sha256": "c83e3e40ea2eeaa6e1f7e9f678fb6c3bba388a33e863115c823c48ca49a04d89"
+    },
+    {
+      "original": "promo/full/items/scale-shield.webp",
+      "preserved": "promo/full/items/scale-shield.webp",
+      "sha256": "73d0ee64cf5493f21b48810718bcf7d66599f40fee788793498c68db8b717eb4"
+    },
+    {
+      "original": "promo/full/items/scale-shoulders.webp",
+      "preserved": "promo/full/items/scale-shoulders.webp",
+      "sha256": "885b58f4b703d68be6d92142d32322f3ff9b833d7955ab56911063ef6d0a73cd"
+    },
+    {
+      "original": "promo/full/items/sea-amulet.webp",
+      "preserved": "promo/full/items/sea-amulet.webp",
+      "sha256": "46f309c5687d96a0aeb10989f3c0b6338c89ce9258dd85910de15c2ef7efbc42"
+    },
+    {
+      "original": "promo/full/items/sea-arms.webp",
+      "preserved": "promo/full/items/sea-arms.webp",
+      "sha256": "c5717694eac3a1de12ed4731c74168a62ac7f7ccc30ba2da6dcf4602fe4035c3"
+    },
+    {
+      "original": "promo/full/items/sea-buckler.webp",
+      "preserved": "promo/full/items/sea-buckler.webp",
+      "sha256": "ce7c91b337cf79a4b855ce9cf76394436a07a32f1d9c34f11d313267a94770d2"
+    },
+    {
+      "original": "promo/full/items/sea-chest.webp",
+      "preserved": "promo/full/items/sea-chest.webp",
+      "sha256": "6bc5556ad7f81dd29a183d9a6a20cf4878486ee2014646a882f72ed748e70819"
+    },
+    {
+      "original": "promo/full/items/sea-cutlass.webp",
+      "preserved": "promo/full/items/sea-cutlass.webp",
+      "sha256": "1670798d6e0e085d2150e27193817b87521bc2ed7c25933aaa33badb9f75d6d0"
+    },
+    {
+      "original": "promo/full/items/sea-harpoon.webp",
+      "preserved": "promo/full/items/sea-harpoon.webp",
+      "sha256": "9bd542ef0f84d45fdeb5e3930cef53c5b2c50cefae95535b5c2709144ee690d8"
+    },
+    {
+      "original": "promo/full/items/sea-head.webp",
+      "preserved": "promo/full/items/sea-head.webp",
+      "sha256": "941949597530a7edba58ceca49b8d05a677d3814f8c9a41024c2420e715a43a3"
+    },
+    {
+      "original": "promo/full/items/sea-legs.webp",
+      "preserved": "promo/full/items/sea-legs.webp",
+      "sha256": "d8cc84b159f324f3ab64d0c1bbcf166536e34ed83e86de388016cd671d8de29b"
+    },
+    {
+      "original": "promo/full/items/wand-amulet.webp",
+      "preserved": "promo/full/items/wand-amulet.webp",
+      "sha256": "673ecffcbfb41c743ebdf32047c90420a2f6441d8987c46b554ad5894393f44f"
+    },
+    {
+      "original": "promo/full/items/wand-blade.webp",
+      "preserved": "promo/full/items/wand-blade.webp",
+      "sha256": "3d9c214e879d845611f9404b19009834ec4fe8b59ed307b93dabcf95f2c00b95"
+    },
+    {
+      "original": "promo/full/items/wand-chest.webp",
+      "preserved": "promo/full/items/wand-chest.webp",
+      "sha256": "a553e56b822c99e5d9a74d9572f6f2f63f546c9ed8543226c3f9ef07fedcaf06"
+    },
+    {
+      "original": "promo/full/items/wand-dagger.webp",
+      "preserved": "promo/full/items/wand-dagger.webp",
+      "sha256": "dce98ba3ab25e21124ea98d1e06894994e128746c9731b037925039471dfcd29"
+    },
+    {
+      "original": "promo/full/items/wand-head.webp",
+      "preserved": "promo/full/items/wand-head.webp",
+      "sha256": "1c5cfb73896307b7841986ec3caef0ce84d1b1f010f6c7171842789276ec985c"
+    },
+    {
+      "original": "promo/full/items/wand-legs.webp",
+      "preserved": "promo/full/items/wand-legs.webp",
+      "sha256": "9576479975f02560c29399505a07a241a7b355b7df559d9dc909c0cb8c267558"
+    },
+    {
+      "original": "promo/golem.webp",
+      "preserved": "promo/golem.webp",
+      "sha256": "0f8cbddacedff88ba3b4c1cfaba630670584460c659e25ae336ec7ea0ce23fbb"
+    },
+    {
+      "original": "promo/griffin.webp",
+      "preserved": "promo/griffin.webp",
+      "sha256": "55dd5b69c3b729d983a68a59970b1b61d8a7ab09a780a9b1edeef2cf1a52df72"
+    },
+    {
+      "original": "promo/it-elx-health.webp",
+      "preserved": "promo/it-elx-health.webp",
+      "sha256": "fcf930672925820bdadc51914147517fa361351eb4a5aa96b6fa1bfcca37e0e6"
+    },
+    {
+      "original": "promo/it-elx-power.webp",
+      "preserved": "promo/it-elx-power.webp",
+      "sha256": "7436f92bff6b16f25e8f6ef43b9c7c44e56f1d0ac21c830c53d6362768d69676"
+    },
+    {
+      "original": "promo/it-honeyjar.webp",
+      "preserved": "promo/it-honeyjar.webp",
+      "sha256": "d62f2128acf63f22a0e9ef27505068d11b3cd00c27058c708afece0318385f0a"
+    },
+    {
+      "original": "promo/it-luck.webp",
+      "preserved": "promo/it-luck.webp",
+      "sha256": "e880027ce2561fa827c443bfc6e2eb118c59d11155b74e52d460dd2e1eaced40"
+    },
+    {
+      "original": "promo/it-scrollregen.webp",
+      "preserved": "promo/it-scrollregen.webp",
+      "sha256": "d6bfd67922fb9613855861d1ddf4b6fbc3b1e012c6903f778bd07b4804ed9610"
+    },
+    {
+      "original": "promo/it-scrollvenom.webp",
+      "preserved": "promo/it-scrollvenom.webp",
+      "sha256": "5a8f4296d74a16ed20cb03095d84e6b24c854ff40f49eb40327a1729da4f566d"
+    },
+    {
+      "original": "promo/it-stoneskin.webp",
+      "preserved": "promo/it-stoneskin.webp",
+      "sha256": "22310d250c85ea5294717e60f9c80621787eaa50b29140bd50b6e27fa8c147bd"
+    },
+    {
+      "original": "promo/it-storm.webp",
+      "preserved": "promo/it-storm.webp",
+      "sha256": "94a6b42edbaa02bb4a9b7fb1b4aaa4032f58cd3c66cd94fbf7642303120ca7be"
+    },
+    {
+      "original": "promo/live-desert.webp",
+      "preserved": "promo/live-desert.webp",
+      "sha256": "7ca9d0dc38feecac09d6833628200538546d7f8ee4d6eec7dfcd0031938001cb"
+    },
+    {
+      "original": "promo/live-fog.webp",
+      "preserved": "promo/live-fog.webp",
+      "sha256": "104eacaf71f85d8a6a5e6de8aed98776e834485cdf030c11f4c3667c52ac4794"
+    },
+    {
+      "original": "promo/live-mill.webp",
+      "preserved": "promo/live-mill.webp",
+      "sha256": "11a5d6165fc72fabe7e86d41141a429fec2ec6d814a8118b9e513f083c5a4914"
+    },
+    {
+      "original": "promo/live-night.webp",
+      "preserved": "promo/live-night.webp",
+      "sha256": "13066c687cada514aa4c234a7db56a4ee85dcb91a4f169d7ff71ccd7369bcea3"
+    },
+    {
+      "original": "promo/live-river.webp",
+      "preserved": "promo/live-river.webp",
+      "sha256": "66bbdbd04785c28da079c3e251b57c82a42c1de1c336daefbd606082e49fae4e"
+    },
+    {
+      "original": "promo/live-siege.webp",
+      "preserved": "promo/live-siege.webp",
+      "sha256": "9cfbeca80f2ffd13728b4e5692068ce380dfbf50b808d802e2b0c0228953e3a3"
+    },
+    {
+      "original": "promo/live-snow.webp",
+      "preserved": "promo/live-snow.webp",
+      "sha256": "7676b55a5b895a8d1e19252fe7cf47d6ab0e593ca5f7d0558028be0ed950f697"
+    },
+    {
+      "original": "promo/live-storm.webp",
+      "preserved": "promo/live-storm.webp",
+      "sha256": "763b965dbb1fcc71f4453f39280b8bb49c9c7fd6e3d8a93c76278345ac4477b3"
+    },
+    {
+      "original": "promo/m-assassin.webp",
+      "preserved": "promo/m-assassin.webp",
+      "sha256": "f5a14dce1e79d61adb1bb21deb14fb23ab4789ef39c08367ffeeb6a47cc1538c"
+    },
+    {
+      "original": "promo/m-badger.webp",
+      "preserved": "promo/m-badger.webp",
+      "sha256": "3db5223de34afef351a7dd9241d225ebc57539b6e528bce8154f8233441bdf0a"
+    },
+    {
+      "original": "promo/m-bandit.webp",
+      "preserved": "promo/m-bandit.webp",
+      "sha256": "b18ee9706c21f1b31e3508eb75ed7535fca1b114766944f065ce5a20fda4e704"
+    },
+    {
+      "original": "promo/m-barrowman.webp",
+      "preserved": "promo/m-barrowman.webp",
+      "sha256": "3662a8997a9b5e2ba6d8be3ec5dab0e756d98f21464a7fd2a607e6ce7f5f105c"
+    },
+    {
+      "original": "promo/m-bear.webp",
+      "preserved": "promo/m-bear.webp",
+      "sha256": "ec8800476eaea1f08caa639728ac6d2fd9f37f27b5ef085321be4cf2ec0dab4c"
+    },
+    {
+      "original": "promo/m-beetle.webp",
+      "preserved": "promo/m-beetle.webp",
+      "sha256": "5a0abc3d6c7f9e390eaa33bd8775bef88f710d4618b366baad5e66917c334843"
+    },
+    {
+      "original": "promo/m-berserk.webp",
+      "preserved": "promo/m-berserk.webp",
+      "sha256": "16cc89b9e15804f252c7eb969c35939e77d53f9aef4c529b7a3cf7068c78e6da"
+    },
+    {
+      "original": "promo/m-boar.webp",
+      "preserved": "promo/m-boar.webp",
+      "sha256": "df95aff0e9a8c3c0078d58b6cbec8a3c68e8df38a7db6fb5c8ff5f1d628100c5"
+    },
+    {
+      "original": "promo/m-bolotnik.webp",
+      "preserved": "promo/m-bolotnik.webp",
+      "sha256": "2105447275773a72df47e2a82c61700af720de9b6f13f222118a9a492ecd017e"
+    },
+    {
+      "original": "promo/m-boneknight.webp",
+      "preserved": "promo/m-boneknight.webp",
+      "sha256": "f9dd2d5955e18cfe5306e79b423dccbd0094350c4a262433a5a474536f41f1dc"
+    },
+    {
+      "original": "promo/m-bumblebee.webp",
+      "preserved": "promo/m-bumblebee.webp",
+      "sha256": "b50819b42cb29bae6fe04aa0f205e0535be0a3a15a74442e59dcb7d3d86336fc"
+    },
+    {
+      "original": "promo/m-captain.webp",
+      "preserved": "promo/m-captain.webp",
+      "sha256": "279f8ce55d26b2470292e8b7b17242993c508ed5c4e4c5c08a41728f413e3301"
+    },
+    {
+      "original": "promo/m-carapace.webp",
+      "preserved": "promo/m-carapace.webp",
+      "sha256": "31f54a4e51ea3f7f8f3ad4bc3b371b2c8e22980d844387bbdcb308522e80320d"
+    },
+    {
+      "original": "promo/m-coralhulk.webp",
+      "preserved": "promo/m-coralhulk.webp",
+      "sha256": "45e7832b4ad0b2d8eb05a23cc9b465d777080e865b4852f08b99c2281ee3d9a5"
+    },
+    {
+      "original": "promo/m-crab.webp",
+      "preserved": "promo/m-crab.webp",
+      "sha256": "6f6d8bfba01d06622e8f9111db17a6fb1440bd575c3518a33f376d3e9bc54a4d"
+    },
+    {
+      "original": "promo/m-crystalid.webp",
+      "preserved": "promo/m-crystalid.webp",
+      "sha256": "eec96bf8dae2946f4b9869ecf1de0be715ef76a3fc35a389c839b004303737b5"
+    },
+    {
+      "original": "promo/m-eagle.webp",
+      "preserved": "promo/m-eagle.webp",
+      "sha256": "a025636dc96cf8d68af776081b8e5837a15c8fbf30727afdde294cdfcb433d12"
+    },
+    {
+      "original": "promo/m-elk.webp",
+      "preserved": "promo/m-elk.webp",
+      "sha256": "28aa9d6fb91c9cc9012b0b2d5b99685d43f4349183a1f31749e404736c6769c9"
+    },
+    {
+      "original": "promo/m-firetail.webp",
+      "preserved": "promo/m-firetail.webp",
+      "sha256": "428a2b5045eee6be007cce234b8b3fa75b1e23205f6fc4cbf487933ad3ac40b5"
+    },
+    {
+      "original": "promo/m-fluoritefly.webp",
+      "preserved": "promo/m-fluoritefly.webp",
+      "sha256": "ce7e14f97807d5ed1041fcd3163ef36662720f1e2cf0c458b20fc7c35eb0c57d"
+    },
+    {
+      "original": "promo/m-forestling.webp",
+      "preserved": "promo/m-forestling.webp",
+      "sha256": "c0cff56e2eeffd46ef927860ec8b0f2b9cd29599d05d5ac0850537ce9dca351a"
+    },
+    {
+      "original": "promo/m-fox.webp",
+      "preserved": "promo/m-fox.webp",
+      "sha256": "4d3676a11a8b64ecdbf188de1b036527d3cfc94376bed7069188f5c204a25d91"
+    },
+    {
+      "original": "promo/m-ghoul.webp",
+      "preserved": "promo/m-ghoul.webp",
+      "sha256": "fe18337bebd5c7c78531ed79ea2521a30fb6799f46debd583c91ebe302e04b1f"
+    },
+    {
+      "original": "promo/m-glowmaw.webp",
+      "preserved": "promo/m-glowmaw.webp",
+      "sha256": "ff72c91bb6e23355e7b7999472ab6a0daddb4e26c0c4f229104188eb5aaf6cbc"
+    },
+    {
+      "original": "promo/m-goat.webp",
+      "preserved": "promo/m-goat.webp",
+      "sha256": "5142c4457edb3eb56eb88016aac3347b21d3efd3061596576cb6a00cd726edae"
+    },
+    {
+      "original": "promo/m-goblin.webp",
+      "preserved": "promo/m-goblin.webp",
+      "sha256": "6308db72f10a31eb2ef2797a70040a70b75640cd0a437fe92fc828c724653641"
+    },
+    {
+      "original": "promo/m-granitespirit.webp",
+      "preserved": "promo/m-granitespirit.webp",
+      "sha256": "9ab1c8773088e8ef01ffa7893af931e841958f1161b630dc23e66126240c1448"
+    },
+    {
+      "original": "promo/m-graphitegolem.webp",
+      "preserved": "promo/m-graphitegolem.webp",
+      "sha256": "f336bab7f909009d7216d573939e9345d680cb0914b1cd147b28ea6e29074ce8"
+    },
+    {
+      "original": "promo/m-gull.webp",
+      "preserved": "promo/m-gull.webp",
+      "sha256": "69408d03e5612969c84c742d23ece6676bd345bb852a114fe3a76f1b20bed096"
+    },
+    {
+      "original": "promo/m-hedgehog.webp",
+      "preserved": "promo/m-hedgehog.webp",
+      "sha256": "5ea91fbce2964853b987c2f1c026875089086d8288e2a1499080b0cf3a4e4544"
+    },
+    {
+      "original": "promo/m-hermit.webp",
+      "preserved": "promo/m-hermit.webp",
+      "sha256": "03dbd09499e55387395e5bcd73a0c5bef3927591bdda1fcee18e9a6fde5be0e5"
+    },
+    {
+      "original": "promo/m-heron.webp",
+      "preserved": "promo/m-heron.webp",
+      "sha256": "1fc24e962a672e23301d5ac7b32721a423c4b7074d74f4f8a9e67286d8d29515"
+    },
+    {
+      "original": "promo/m-ironguard.webp",
+      "preserved": "promo/m-ironguard.webp",
+      "sha256": "b4bf88853e95d8243f34f49c338f102dfe4a1e39158f4b0c4e14c0f1ed3ccc37"
+    },
+    {
+      "original": "promo/m-ironscarab.webp",
+      "preserved": "promo/m-ironscarab.webp",
+      "sha256": "690230a931234ad239c018d9ad5fe70826d79a326b50fa4b5ba22f43327bacfe"
+    },
+    {
+      "original": "promo/m-leech.webp",
+      "preserved": "promo/m-leech.webp",
+      "sha256": "a13a6039deaf987b7ff73ccc4a7fe24de38b13c68abaa571926ef5fe7a5580bc"
+    },
+    {
+      "original": "promo/m-leopard.webp",
+      "preserved": "promo/m-leopard.webp",
+      "sha256": "98ee8e11a60f727b0fefb2da0ce5e63b01f5834c0b19d0acbc180fca4cfe9298"
+    },
+    {
+      "original": "promo/m-lynx.webp",
+      "preserved": "promo/m-lynx.webp",
+      "sha256": "c3b75379aa2e4e5a7594b7679ea838857130233f5df8077c31c295f81e19f59f"
+    },
+    {
+      "original": "promo/m-malachitelizard.webp",
+      "preserved": "promo/m-malachitelizard.webp",
+      "sha256": "6c44250d1716b0e97620336be7d8741f66207fd6b72b35a881b2140743d0be21"
+    },
+    {
+      "original": "promo/m-mantis.webp",
+      "preserved": "promo/m-mantis.webp",
+      "sha256": "5663295933e79eac14ff9982b11d814d03238ff5ee3984a25d05b841619e0a8c"
+    },
+    {
+      "original": "promo/m-micabeetle.webp",
+      "preserved": "promo/m-micabeetle.webp",
+      "sha256": "6ca333a13c9e416a0a32ec23288dbe491e77297928067fce6a9a6d9607f09e0f"
+    },
+    {
+      "original": "promo/m-mimic.webp",
+      "preserved": "promo/m-mimic.webp",
+      "sha256": "04ad7f6c6d3703cc4cdbb44398eff4738605c9b39d7b3f3a17b5056d5398a511"
+    },
+    {
+      "original": "promo/m-moonmoth.webp",
+      "preserved": "promo/m-moonmoth.webp",
+      "sha256": "0cba9c70c117f043e2bcebe7ad910ed02efa601d15276cce2667ac288ab3d278"
+    },
+    {
+      "original": "promo/m-mushroom.webp",
+      "preserved": "promo/m-mushroom.webp",
+      "sha256": "f49797a4fe22e25f5b4f1aefcefcc54b92e6f2a4f8812efebb400723698484fa"
+    },
+    {
+      "original": "promo/m-nuggetmole.webp",
+      "preserved": "promo/m-nuggetmole.webp",
+      "sha256": "56200eec59706a991b1ea5bf1f402d6785176a9a563fb125305a4db519e44f98"
+    },
+    {
+      "original": "promo/m-ogre.webp",
+      "preserved": "promo/m-ogre.webp",
+      "sha256": "d700db274641990fb2f812b973d2289fb0d6ae784c091a14424739588517a1d2"
+    },
+    {
+      "original": "promo/m-orc.webp",
+      "preserved": "promo/m-orc.webp",
+      "sha256": "c2421cd2594d9092f4297a615fb2ee056dbf9e793170960cf5b137b6722373fe"
+    },
+    {
+      "original": "promo/m-orcShaman.webp",
+      "preserved": "promo/m-orcShaman.webp",
+      "sha256": "2d3f93afc0df616382b1388382d176a4383c7b11141d0193afa9b3754740f0de"
+    },
+    {
+      "original": "promo/m-otter.webp",
+      "preserved": "promo/m-otter.webp",
+      "sha256": "5f6e22b94ed081a9f0583a6ec714c70a2ba8e47cce47759f751f8cac82ef95ce"
+    },
+    {
+      "original": "promo/m-owl.webp",
+      "preserved": "promo/m-owl.webp",
+      "sha256": "da2589b05cd9993771a39a1eed4b772ee1128064f2ab1fd9663af73bf1f20192"
+    },
+    {
+      "original": "promo/m-pike.webp",
+      "preserved": "promo/m-pike.webp",
+      "sha256": "0f72ffa4624f884014a167e18bfbf61b32b0d09bcc7002e05f0b9755bccf10ca"
+    },
+    {
+      "original": "promo/m-pinestump.webp",
+      "preserved": "promo/m-pinestump.webp",
+      "sha256": "fcdcb1391eac5c6c630b1916cd164d009fea1ccca372a0c6c7cbf43b44049189"
+    },
+    {
+      "original": "promo/m-quartzspider.webp",
+      "preserved": "promo/m-quartzspider.webp",
+      "sha256": "428b980b028bf073513d1c44cc43bda062b8418296afe6ef68dc71a8c4808b26"
+    },
+    {
+      "original": "promo/m-ramtur.webp",
+      "preserved": "promo/m-ramtur.webp",
+      "sha256": "d211d4299f5fc1fe7dc45e6aa4bb2edae20197c95c20023f0c30fdf5a16d94a7"
+    },
+    {
+      "original": "promo/m-rat.webp",
+      "preserved": "promo/m-rat.webp",
+      "sha256": "757976625df1c0e8c61932c8c561ef34d55711af93c7fabc5f8e2f1641ef6ba0"
+    },
+    {
+      "original": "promo/m-rhino.webp",
+      "preserved": "promo/m-rhino.webp",
+      "sha256": "8c69892221839c11fc322135af046a8fb0ae14937e474d6d2160d9530b9b49d5"
+    },
+    {
+      "original": "promo/m-rocklizard.webp",
+      "preserved": "promo/m-rocklizard.webp",
+      "sha256": "b539cdcc78936385666701e62631ca0fe6174c897416468c96079d8103ebf685"
+    },
+    {
+      "original": "promo/m-salamander.webp",
+      "preserved": "promo/m-salamander.webp",
+      "sha256": "81153c23c3cdb82cc7933e5204ff0ee83e277dbaeb1d88f6b0e67f94a706daaf"
+    },
+    {
+      "original": "promo/m-scorp1.webp",
+      "preserved": "promo/m-scorp1.webp",
+      "sha256": "86760fbcd2b9bac557cbcace9875b1519e908949c786c85ac984ab422fbdad39"
+    },
+    {
+      "original": "promo/m-scorp10.webp",
+      "preserved": "promo/m-scorp10.webp",
+      "sha256": "627d7994ec8e860174e42c6bde7a69fbcc80220ea9408b51ad6b40b192532046"
+    },
+    {
+      "original": "promo/m-scorp2.webp",
+      "preserved": "promo/m-scorp2.webp",
+      "sha256": "e4b63eca09a71825eca22a347e90e14adf4c330b8e95902224674b9cd8c25485"
+    },
+    {
+      "original": "promo/m-scorp3.webp",
+      "preserved": "promo/m-scorp3.webp",
+      "sha256": "49a2cbb9d3c5a05cf7e1775d313323470f86e7baeeb2aa2396ab21117219441c"
+    },
+    {
+      "original": "promo/m-scorp4.webp",
+      "preserved": "promo/m-scorp4.webp",
+      "sha256": "52110543d4683bde74ca8f5127a0a839651428bb87526fa501288a8e2e290726"
+    },
+    {
+      "original": "promo/m-scorp5.webp",
+      "preserved": "promo/m-scorp5.webp",
+      "sha256": "461cbc7da04d9f1ac9da944b250182a6fa13c00e3b2a01c55c7e25ec4350dd58"
+    },
+    {
+      "original": "promo/m-scorp6.webp",
+      "preserved": "promo/m-scorp6.webp",
+      "sha256": "731c5000873f4a85a26621dd0805a3a56072a8b0519a5753d597356859ee296c"
+    },
+    {
+      "original": "promo/m-scorp7.webp",
+      "preserved": "promo/m-scorp7.webp",
+      "sha256": "3c157ef6390fd825b65d8878336bbf897771e2d842ec94da45c89ea654218536"
+    },
+    {
+      "original": "promo/m-scorp8.webp",
+      "preserved": "promo/m-scorp8.webp",
+      "sha256": "c26e879b2a9949b435fcac2372f42b14ebfab78f8d88f3c125a7a6bfdd22f0ff"
+    },
+    {
+      "original": "promo/m-scorp9.webp",
+      "preserved": "promo/m-scorp9.webp",
+      "sha256": "4ad9ecd73a83476f470f5ac2738b6704ea462d6c254f1a197de5f1e21eb6686e"
+    },
+    {
+      "original": "promo/m-selenebat.webp",
+      "preserved": "promo/m-selenebat.webp",
+      "sha256": "b55f92c11b3be0837c4926dc2d450b28781bcadce0ae4c210e1189d55ee2b127"
+    },
+    {
+      "original": "promo/m-shadow.webp",
+      "preserved": "promo/m-shadow.webp",
+      "sha256": "fe4d0977cb4532df40ed75895e5c03c45426baf6a9809112176b40943561d146"
+    },
+    {
+      "original": "promo/m-skeleton.webp",
+      "preserved": "promo/m-skeleton.webp",
+      "sha256": "c50ead7a5be5b50a09772fecace20080305d437d9b69634197d8632b759c7396"
+    },
+    {
+      "original": "promo/m-smuggler.webp",
+      "preserved": "promo/m-smuggler.webp",
+      "sha256": "27d827ccd09d0a87a4a7608abc1877649ba2b4195cff140e46499d517e66bbc4"
+    },
+    {
+      "original": "promo/m-spider.webp",
+      "preserved": "promo/m-spider.webp",
+      "sha256": "b02ef91e21d308987abba69d322d6a84720e776a9bb25803ddc9b21f7b02b9e8"
+    },
+    {
+      "original": "promo/m-stormray.webp",
+      "preserved": "promo/m-stormray.webp",
+      "sha256": "589ea51ae243eee0d5abe96de315922bd15edca37aa9bbf051c68e8f5670f4ea"
+    },
+    {
+      "original": "promo/m-thornback.webp",
+      "preserved": "promo/m-thornback.webp",
+      "sha256": "4cb5bb10c429f52fadbcfab73fc90892802f42744f0a78c64ea7620780daec03"
+    },
+    {
+      "original": "promo/m-tidecaller.webp",
+      "preserved": "promo/m-tidecaller.webp",
+      "sha256": "45d4fe79e1e8bff448222f2a80aff6459760debac70b099c2aafef894d8228d3"
+    },
+    {
+      "original": "promo/m-viper.webp",
+      "preserved": "promo/m-viper.webp",
+      "sha256": "adf2507f744ae0b2251da54fea007bbc11140dbdb1a349e8af1f7645df4f6374"
+    },
+    {
+      "original": "promo/m-vulture.webp",
+      "preserved": "promo/m-vulture.webp",
+      "sha256": "782a607d59838d816d26875572bf1253651da48eca2ff6c4a8a2ae1508e097f2"
+    },
+    {
+      "original": "promo/m-weaver.webp",
+      "preserved": "promo/m-weaver.webp",
+      "sha256": "4369f44a62f93e95520c160ce5b510bebb036402b42b8ff5dca6459dc9907dd1"
+    },
+    {
+      "original": "promo/m-wildbees.webp",
+      "preserved": "promo/m-wildbees.webp",
+      "sha256": "426a2e5c816dee4358c0bcb2f703db0f2920ecd94b481e097bbda79f9524cf8c"
+    },
+    {
+      "original": "promo/m-wisp.webp",
+      "preserved": "promo/m-wisp.webp",
+      "sha256": "da9723b9e7af4f7f31fc86d888fe6a4af54c42be5d03ab119796b4cee6eff8bf"
+    },
+    {
+      "original": "promo/m-wolf.webp",
+      "preserved": "promo/m-wolf.webp",
+      "sha256": "5c6ee6b501aa26729bb05a8999c80be80231c5f9c6ae0ad0dea6b5d7427b807e"
+    },
+    {
+      "original": "promo/n-alchemist.webp",
+      "preserved": "promo/n-alchemist.webp",
+      "sha256": "e3e49b1f3fdd6620d0f1189427bcf1698e0820ab6367462418890850b7f70730"
+    },
+    {
+      "original": "promo/n-beaver-library.webp",
+      "preserved": "promo/n-beaver-library.webp",
+      "sha256": "150f5fb66e63e59788285296ffa63e3e30e220cebbcf761b636a1a842e0026ee"
+    },
+    {
+      "original": "promo/n-crane-artist.webp",
+      "preserved": "promo/n-crane-artist.webp",
+      "sha256": "f5ad3ccf323afa4109e8cd32e801fbb062e5fa8a9c4f3e79517d6f5bc66df7b5"
+    },
+    {
+      "original": "promo/n-goblin-tavern.webp",
+      "preserved": "promo/n-goblin-tavern.webp",
+      "sha256": "22cf0615afd11f5b9dc15c0d1d52ca06062b5c3c226b744cee288c6554215b3c"
+    },
+    {
+      "original": "promo/n-junker.webp",
+      "preserved": "promo/n-junker.webp",
+      "sha256": "599ce021d2aa5ba01e2fc2342fc76294ebdbe59786a4e72b6d0e85153d412572"
+    },
+    {
+      "original": "promo/n-kennel-keeper.webp",
+      "preserved": "promo/n-kennel-keeper.webp",
+      "sha256": "d7a5ba4d5d5607523c01a9d467f1adc462d146bc59356482bc7393af3d4bbc86"
+    },
+    {
+      "original": "promo/n-merchant.webp",
+      "preserved": "promo/n-merchant.webp",
+      "sha256": "5b531ed93fc1d572154b89773cc9d3cad0df695bb0f91939959d1b1a4e7e2500"
+    },
+    {
+      "original": "promo/n-mouse-mill.webp",
+      "preserved": "promo/n-mouse-mill.webp",
+      "sha256": "d390e6c2def2f139f7560aa1b9cf0d63bb6bab16601e9641ade4316d7afeae73"
+    },
+    {
+      "original": "promo/n-seal-lighthouse.webp",
+      "preserved": "promo/n-seal-lighthouse.webp",
+      "sha256": "37e7c6692d74bdba329702df0f07b099d4aff659bd47066dbae027974dc7d438"
+    },
+    {
+      "original": "promo/onyx.webp",
+      "preserved": "promo/onyx.webp",
+      "sha256": "1340ecbd0fef5cbead11479d3460b31f03d73a614e6ccb1989f8db5390be10ac"
+    },
+    {
+      "original": "promo/originals/spells/chaos.png",
+      "preserved": "promo/originals/spells/chaos.png",
+      "sha256": "9ad23406ed68189a809988f544e650a36900b93b8aefe882878b3d6ccbff40f2"
+    },
+    {
+      "original": "promo/originals/spells/fire.png",
+      "preserved": "promo/originals/spells/fire.png",
+      "sha256": "0f8eaf468b701e7d251d44442e05943aa7ea8a885f61140d23b4687c23d34275"
+    },
+    {
+      "original": "promo/originals/spells/fury.png",
+      "preserved": "promo/originals/spells/fury.png",
+      "sha256": "60d193c5048483abf2c63b60234f2df7991495973bc9bde19d1f80ff4757abc6"
+    },
+    {
+      "original": "promo/originals/spells/heal.png",
+      "preserved": "promo/originals/spells/heal.png",
+      "sha256": "4ea66c51351f3060d5eac6b71f511b73d9c0f077a6b61dbf39488a4970e0e4ac"
+    },
+    {
+      "original": "promo/originals/spells/lightning.png",
+      "preserved": "promo/originals/spells/lightning.png",
+      "sha256": "05063a0307f052fb4c852ccb378add88d5a89052e67ea8b6ebe435d1d9b26a2f"
+    },
+    {
+      "original": "promo/originals/spells/mirror.png",
+      "preserved": "promo/originals/spells/mirror.png",
+      "sha256": "72d330ce0359da496d85fbb187ddb650726b7f8b71128f71fbc794cc4b05e9fe"
+    },
+    {
+      "original": "promo/originals/spells/pierce.png",
+      "preserved": "promo/originals/spells/pierce.png",
+      "sha256": "609b1afd31dfd55a866ff2f35dd5625aed624e6e72ff741509662a74bda62c57"
+    },
+    {
+      "original": "promo/originals/spells/sacrifice.png",
+      "preserved": "promo/originals/spells/sacrifice.png",
+      "sha256": "8dd3f96ea45f20980784b42d2153c2b74b992fc2a336f4945c7fac468b941fb5"
+    },
+    {
+      "original": "promo/originals/spells/square.png",
+      "preserved": "promo/originals/spells/square.png",
+      "sha256": "ef7eed7d179238ae5d41cd3122cb2012d99852301a396d01a319695b04f06e02"
+    },
+    {
+      "original": "promo/originals/spells/strike.png",
+      "preserved": "promo/originals/spells/strike.png",
+      "sha256": "21efa1854f23bf40fdda807e39b934e20cd620611f46cb43192f8403ee9afc20"
+    },
+    {
+      "original": "promo/originals/spells/tide.png",
+      "preserved": "promo/originals/spells/tide.png",
+      "sha256": "8b3a9e42e3d337e6ff3bcf567c2a6f22f827b6c6d243417d6e2b5dc56bc33a96"
+    },
+    {
+      "original": "promo/originals/spells/transmute.png",
+      "preserved": "promo/originals/spells/transmute.png",
+      "sha256": "5359003561f3c33a523585297accf27d7a903814beb51b433bcfefac2ea5e11a"
+    },
+    {
+      "original": "promo/p-bear.webp",
+      "preserved": "promo/p-bear.webp",
+      "sha256": "ef51ce6432d015f4fdacf429651d11ca42b0b30c039dfba387e8ff185416331c"
+    },
+    {
+      "original": "promo/p-boar.webp",
+      "preserved": "promo/p-boar.webp",
+      "sha256": "71dab760e64da1afa505b11ddebda53b8488434ac9d2337c76780b459acb5f5c"
+    },
+    {
+      "original": "promo/p-cat.webp",
+      "preserved": "promo/p-cat.webp",
+      "sha256": "6a14e55c9f3327a75d522ad7187ef40d351e02e1d09f8753837df2e72cf1928e"
+    },
+    {
+      "original": "promo/p-dog.webp",
+      "preserved": "promo/p-dog.webp",
+      "sha256": "e0a683e58e304be0a73bdc7607823b6d4bfa9dc1102648dca3517d0fb816318c"
+    },
+    {
+      "original": "promo/p-dragon.webp",
+      "preserved": "promo/p-dragon.webp",
+      "sha256": "903ac4a589208d7338b724c054b82ca1e6ccbf4660a74dcf40423ace7f85d5f0"
+    },
+    {
+      "original": "promo/p-fox.webp",
+      "preserved": "promo/p-fox.webp",
+      "sha256": "5a145f630d3257b6de4dac2b8a41092a54b1410777445786e3517ce0fa8f87d4"
+    },
+    {
+      "original": "promo/p-griffin.webp",
+      "preserved": "promo/p-griffin.webp",
+      "sha256": "ea04552d6c8a161a06cf6c23fedddcc358c74e1af630a98fa5b0d285100fa19c"
+    },
+    {
+      "original": "promo/p-hamster.webp",
+      "preserved": "promo/p-hamster.webp",
+      "sha256": "28ef8e8e63d7d142be874140ad673377b44be9b2e07cb8f9a58e0ca4e4763dd6"
+    },
+    {
+      "original": "promo/p-hedgehog.webp",
+      "preserved": "promo/p-hedgehog.webp",
+      "sha256": "2ba4da9f14b95d770cbca85ae08a206c6b2fb97305536ef1c2968b9cc1584f2c"
+    },
+    {
+      "original": "promo/p-lynx.webp",
+      "preserved": "promo/p-lynx.webp",
+      "sha256": "93b2cee1e39ecb08a90d3913ad046ae480869cab325745f6b8986fd0efd4d4bd"
+    },
+    {
+      "original": "promo/p-otter.webp",
+      "preserved": "promo/p-otter.webp",
+      "sha256": "ab800d36fcd76dc73a6e01fc6c9218ffbe71ff43202c47606cba3fdc0605295d"
+    },
+    {
+      "original": "promo/p-owl.webp",
+      "preserved": "promo/p-owl.webp",
+      "sha256": "36d1b115f89ca183d9f68ca11a12a430d3222f0540c72e8cdee42001b6a7f084"
+    },
+    {
+      "original": "promo/p-phoenix.webp",
+      "preserved": "promo/p-phoenix.webp",
+      "sha256": "a0899bf86c6abbab23d7b7ce51e95a2199a15dcf8ddb829c80ca3419d94657c4"
+    },
+    {
+      "original": "promo/p-rat.webp",
+      "preserved": "promo/p-rat.webp",
+      "sha256": "0027b6219b9b066582b92811e68d1b93893ab59dfd3dd41f6be882e52e2d793b"
+    },
+    {
+      "original": "promo/p-spider.webp",
+      "preserved": "promo/p-spider.webp",
+      "sha256": "5085ff0fe645be2f2087a2b0d7608d48c1ca24487baddefb676cf2d221cab735"
+    },
+    {
+      "original": "promo/p-turtle.webp",
+      "preserved": "promo/p-turtle.webp",
+      "sha256": "b61e85f2a1af261e1184c7d82885f04fc55388aecbddb225bd636aae5166930c"
+    },
+    {
+      "original": "promo/p-viper.webp",
+      "preserved": "promo/p-viper.webp",
+      "sha256": "52eda9cec50692838fc3f19b1c9fdf71c7378af078ea3a335a6f976d397b6a75"
+    },
+    {
+      "original": "promo/p-wisp.webp",
+      "preserved": "promo/p-wisp.webp",
+      "sha256": "6387d1ac7e0c0a53453f4342b577cbc9b041d34100af528c852ac972e4999d92"
+    },
+    {
+      "original": "promo/p-wolf.webp",
+      "preserved": "promo/p-wolf.webp",
+      "sha256": "6dc5afb70f8fcfb589e935fb097bb754c539bd5ec9d62fec65ce34cd66eab374"
+    },
+    {
+      "original": "promo/r-bulwark.webp",
+      "preserved": "promo/r-bulwark.webp",
+      "sha256": "d1eb8ce73026fdfb3117c1f6dedd16f98713a36d9a788000c2159a92e5c1651f"
+    },
+    {
+      "original": "promo/r-fury.webp",
+      "preserved": "promo/r-fury.webp",
+      "sha256": "f6103c4726085041d7913f473ddae805dec4c9e43662209ba64fa1ee4e726211"
+    },
+    {
+      "original": "promo/r-haste.webp",
+      "preserved": "promo/r-haste.webp",
+      "sha256": "8bf049f245f94fa4d931e53dc15b282bf7e9d228523cec729c90907475e6e588"
+    },
+    {
+      "original": "promo/r-insight.webp",
+      "preserved": "promo/r-insight.webp",
+      "sha256": "f766a060f0bad8afc52343b1c480be156209fdd4f74ba718e50ac7f91d8777b4"
+    },
+    {
+      "original": "promo/r-might.webp",
+      "preserved": "promo/r-might.webp",
+      "sha256": "5882a6f2ddaf2046277983c1b7977ad50fcd5ce51f7245ab6d0360c7560b6512"
+    },
+    {
+      "original": "promo/r-thorn.webp",
+      "preserved": "promo/r-thorn.webp",
+      "sha256": "ffab8fa73265325d06e8a02d8276388b22ed69f2ebb99071a260784c14cfd15b"
+    },
+    {
+      "original": "promo/r-vitality.webp",
+      "preserved": "promo/r-vitality.webp",
+      "sha256": "54b5eee296e3bacda7e52df106676f5d305cd9a5e21f846e889773ab5ad61201"
+    },
+    {
+      "original": "promo/r-ward.webp",
+      "preserved": "promo/r-ward.webp",
+      "sha256": "279b86906e6a5f109f2eeb510ae24c41cf26fbf951054cbaa2e5df732042916c"
+    },
+    {
+      "original": "promo/refresh-screens.js",
+      "preserved": "archive/legacy-game-promo/refresh-screens.js",
+      "sha256": "6d94c5cc9625d2d978d0c31d97ecc7a4ad4dff6b7ab43c8744d7b60f25900699"
+    },
+    {
+      "original": "promo/ruby.webp",
+      "preserved": "promo/ruby.webp",
+      "sha256": "87462855e113d10920d6c80d6c80a456aeb659421ee0cbd30a4071094a7568dd"
+    },
+    {
+      "original": "promo/s-chaos.webp",
+      "preserved": "promo/s-chaos.webp",
+      "sha256": "de8fadc1aa43da702f6e1d17dfe43f96daf647859c5ed2b802cd8e49e7c4317f"
+    },
+    {
+      "original": "promo/s-divination.webp",
+      "preserved": "archive/legacy-game-promo/s-divination.webp",
+      "sha256": "293558bbb025899b0febc166a558c20e78aa0d1a8e3ce0995928462aa8d5faf3"
+    },
+    {
+      "original": "promo/s-fire.webp",
+      "preserved": "promo/s-fire.webp",
+      "sha256": "5b5a0d9067981ca50d97491b45fae3155034e18c0245453a1f90f299825ed3a2"
+    },
+    {
+      "original": "promo/s-fury.webp",
+      "preserved": "promo/s-fury.webp",
+      "sha256": "2324faafd2da2a9deef4ec6b3a8326a15872f425190ae5fac932a9f7ddc694e3"
+    },
+    {
+      "original": "promo/s-heal.webp",
+      "preserved": "promo/s-heal.webp",
+      "sha256": "a12c197f9f7eb2ed39f256f352e6a7ac93b4b1ae5a5a33d5ce1b67727cafefac"
+    },
+    {
+      "original": "promo/s-lightning.webp",
+      "preserved": "promo/s-lightning.webp",
+      "sha256": "2829179216c81c19c9edfc4323ca609c4be50c30268088b7b88d7e20628ee038"
+    },
+    {
+      "original": "promo/s-mirror.webp",
+      "preserved": "promo/s-mirror.webp",
+      "sha256": "3470e2b3e9d6f52ffcfa8270ef56d874a50f733f41bfdfda2ee76a189f23b0ac"
+    },
+    {
+      "original": "promo/s-pierce.webp",
+      "preserved": "promo/s-pierce.webp",
+      "sha256": "81d06ecb5217b3dbd521e470ebd566099eb68084acd0797434710526521a8552"
+    },
+    {
+      "original": "promo/s-sacrifice.webp",
+      "preserved": "promo/s-sacrifice.webp",
+      "sha256": "4ee3b436d18372fca7aa80bd28fef381db0eb878fb7b476bcd039caf82aeaa2c"
+    },
+    {
+      "original": "promo/s-square.webp",
+      "preserved": "promo/s-square.webp",
+      "sha256": "1957b1e097e5f638697515a7f22e772dd1dd19769050b5a765168e26cc64bae2"
+    },
+    {
+      "original": "promo/s-strike.webp",
+      "preserved": "promo/s-strike.webp",
+      "sha256": "015e407ed0541d9b8c68b1f214820cc337aef6e734843836f7cfad8f643d4af0"
+    },
+    {
+      "original": "promo/s-tide.webp",
+      "preserved": "promo/s-tide.webp",
+      "sha256": "059209b130e9c5d042deed8a96f99e9e84f78abe08abbde98bc7ffa4c8bdab9f"
+    },
+    {
+      "original": "promo/s-transmute.webp",
+      "preserved": "promo/s-transmute.webp",
+      "sha256": "6b1b3db59ce973cba49fb9c47af7686c6062092f292b21ac3f588c78c96ad587"
+    },
+    {
+      "original": "promo/sapphire.webp",
+      "preserved": "promo/sapphire.webp",
+      "sha256": "689f45bbf78b07026b7532c7d4f1a1d2e1341c429823e26f24853fc5c606d7c4"
+    },
+    {
+      "original": "promo/screens-265/bag.png",
+      "preserved": "promo/screens-265/bag.png",
+      "sha256": "73264c7887777f9a5f0c784f35a73ec8c60f38574fb7661b14c0abd4c8615032"
+    },
+    {
+      "original": "promo/screens-265/battle-phone.png",
+      "preserved": "promo/screens-265/battle-phone.png",
+      "sha256": "cd399d2554f7848873d4e2f8d382c28d63698e5b4852e63e29d9903b1357da80"
+    },
+    {
+      "original": "promo/screens-265/battle.png",
+      "preserved": "promo/screens-265/battle.png",
+      "sha256": "f8e698ffbf84b3e754659b46715d02d7d44f380d1c3c988bdf68d6a5cb6f4c6a"
+    },
+    {
+      "original": "promo/screens-265/bestiary.png",
+      "preserved": "promo/screens-265/bestiary.png",
+      "sha256": "fef7cb85c14f54c059b19612b7d4795bd36dc306ffe13728208eebf2f70d92d9"
+    },
+    {
+      "original": "promo/screens-265/dungeon.png",
+      "preserved": "promo/screens-265/dungeon.png",
+      "sha256": "817895bcc0f4a54c0724388c8259649e747b2fe303915772bfe4ebd44b6f45af"
+    },
+    {
+      "original": "promo/screens-265/herocard.png",
+      "preserved": "promo/screens-265/herocard.png",
+      "sha256": "fbb44c3a6c5409797ee499d270489fbddabdc6824c99ef0fe3a0dbca26283115"
+    },
+    {
+      "original": "promo/screens-265/map.png",
+      "preserved": "promo/screens-265/map.png",
+      "sha256": "767d4f45549ff08663043d6d7e3b8bd3cb3f8ffff665a187d84dcfe2bb7ead61"
+    },
+    {
+      "original": "promo/screens-265/valor.png",
+      "preserved": "promo/screens-265/valor.png",
+      "sha256": "1aedd370ae6c428b2986dd06bd407c89672ee5874ad64436ea98e175346acb18"
+    },
+    {
+      "original": "promo/screens-274/alchemist.jpg",
+      "preserved": "promo/screens-274/alchemist.jpg",
+      "sha256": "1b919e5c808d537c13d43769f9f70cb9828c839ddfaa9e63eeb8630d74068ae2"
+    },
+    {
+      "original": "promo/screens-274/bag.jpg",
+      "preserved": "promo/screens-274/bag.jpg",
+      "sha256": "d984dc73a7f8a25d694eea01af014596436d5de800f553485ff8322ae4ffe34f"
+    },
+    {
+      "original": "promo/screens-274/battle-phone.jpg",
+      "preserved": "promo/screens-274/battle-phone.jpg",
+      "sha256": "64dce96ef40807c37a145af7494d6a49703aeab3827996ce027e06fd5f89750f"
+    },
+    {
+      "original": "promo/screens-274/battle.jpg",
+      "preserved": "promo/screens-274/battle.jpg",
+      "sha256": "8b1a31c0ac500179a538e2b51cd82b1713f0d6028a0f0f755153091b6e511803"
+    },
+    {
+      "original": "promo/screens-274/bestiary.jpg",
+      "preserved": "promo/screens-274/bestiary.jpg",
+      "sha256": "635de707bf413bbfd838f0a1a15b96588e47764092975f0ef9a7c43689d9372b"
+    },
+    {
+      "original": "promo/screens-274/dungeon.jpg",
+      "preserved": "promo/screens-274/dungeon.jpg",
+      "sha256": "85eac67d59e96f64b0d2ccc3ba948bdcadd81a410dce112a39bb44d688aff87e"
+    },
+    {
+      "original": "promo/screens-274/herocard.jpg",
+      "preserved": "promo/screens-274/herocard.jpg",
+      "sha256": "08ff774c8053db77ff796aefc82a9e51e0979f7f497defbb74a2094b309097ad"
+    },
+    {
+      "original": "promo/screens-274/map.jpg",
+      "preserved": "promo/screens-274/map.jpg",
+      "sha256": "6803bcfece0b35c8083a8e26eb0072dd585c7d3da166e4201bab414865a8610f"
+    },
+    {
+      "original": "promo/screens-274/market.jpg",
+      "preserved": "promo/screens-274/market.jpg",
+      "sha256": "4c6911a799b1e825e1be612dce0a95d648f6a63d7022314bebb88790be1ec2db"
+    },
+    {
+      "original": "promo/screens-274/tavern.jpg",
+      "preserved": "promo/screens-274/tavern.jpg",
+      "sha256": "5bfc49d75dd228591d59d9886a6542a4ac673aba2f62efeff3bb81bef6227938"
+    },
+    {
+      "original": "promo/screens-274/townhall.jpg",
+      "preserved": "promo/screens-274/townhall.jpg",
+      "sha256": "6635f435cb8945af1dbdc9efa8fbf4ae536ca1bd109b23b79ab3c81136e991f0"
+    },
+    {
+      "original": "promo/screens-274/valor.jpg",
+      "preserved": "promo/screens-274/valor.jpg",
+      "sha256": "9c7d0241e1fbb633cec1cce71c30d2942661981930dbf6a2c2806c46e4488316"
+    },
+    {
+      "original": "promo/shot-bag.webp",
+      "preserved": "archive/legacy-game-promo/shot-bag.webp",
+      "sha256": "73c9726cf43ee5a2baa6a7144a5f4fbe1e3aaa809b05761f9dac139af8782467"
+    },
+    {
+      "original": "promo/shot-battle-phone.webp",
+      "preserved": "archive/legacy-game-promo/shot-battle-phone.webp",
+      "sha256": "1770392408fe82a4218e61a03999d881bfe37e5fba1bca6c4fdca9c596dac051"
+    },
+    {
+      "original": "promo/shot-battle.webp",
+      "preserved": "archive/legacy-game-promo/shot-battle.webp",
+      "sha256": "d714291f8875aaa1aa551cc36fb57179bd5935e01842e2c0a2b34c3ab8c80a9d"
+    },
+    {
+      "original": "promo/shot-bestiary.webp",
+      "preserved": "archive/legacy-game-promo/shot-bestiary.webp",
+      "sha256": "2a940c142cdf9e3c0796fea3c9f87df9f3ae0c836d9125406adc41a48d3ddd6f"
+    },
+    {
+      "original": "promo/shot-dungeon.webp",
+      "preserved": "archive/legacy-game-promo/shot-dungeon.webp",
+      "sha256": "153e19fc38515010b398f768a08570c38272e9de4a7dd6bc801f49e0c8aa4333"
+    },
+    {
+      "original": "promo/shot-herocard.webp",
+      "preserved": "archive/legacy-game-promo/shot-herocard.webp",
+      "sha256": "429998a774fd88803d64e72c194829fcac1b197c156bcc59e58d485da95e72d5"
+    },
+    {
+      "original": "promo/shot-lh-avalanche.webp",
+      "preserved": "archive/legacy-game-promo/shot-lh-avalanche.webp",
+      "sha256": "84e113802b685372b642a08419adc93706d1a10030e82e24095ea03121a5b796"
+    },
+    {
+      "original": "promo/shot-lh-mirrors.webp",
+      "preserved": "archive/legacy-game-promo/shot-lh-mirrors.webp",
+      "sha256": "b9c2646e81fb00acd24b8e1e3ad5e8e31dc03fcab6241d222894f40bbd6436c4"
+    },
+    {
+      "original": "promo/shot-map.webp",
+      "preserved": "archive/legacy-game-promo/shot-map.webp",
+      "sha256": "a54fc36c7bb2893dbc11634632841b1c7b0d1b300677de2161ce480b3b9bec68"
+    },
+    {
+      "original": "promo/shot-valor.webp",
+      "preserved": "archive/legacy-game-promo/shot-valor.webp",
+      "sha256": "67ba480ae616c7941d6335fe86c247873befffca6d4c7fecd5c8f04faca11326"
+    },
+    {
+      "original": "promo/treant.webp",
+      "preserved": "promo/treant.webp",
+      "sha256": "b3ac09cb0911330469eb4105580e4fa936c718fb79690819e2fbeb6dd6afe4ef"
+    },
+    {
+      "original": "promo/troll.webp",
+      "preserved": "promo/troll.webp",
+      "sha256": "5e5f6c2e7846ec95b28cefa2c0d17ea6d4e4c08e1eb2e6a2bb1e62e25d16fc14"
+    },
+    {
+      "original": "promo/v-altar.webp",
+      "preserved": "archive/legacy-game-promo/v-altar.webp",
+      "sha256": "43aab6d43e149dab4186edd0e1a74f08a9809c4512d9a671f060707ce9c10d00"
+    },
+    {
+      "original": "promo/v-castle.webp",
+      "preserved": "promo/v-castle.webp",
+      "sha256": "ff68ab8bfa1db2785a1c1c4a315a43e40d2aeb76d4e2b7913eb97c666eb8bda2"
+    },
+    {
+      "original": "promo/v-dungeon.webp",
+      "preserved": "archive/legacy-game-promo/v-dungeon.webp",
+      "sha256": "96f8c205226d5c23bcc3682b6b40e4fabb10231eed532eeae8a3620a0c4069cd"
+    },
+    {
+      "original": "promo/v-fence-down.webp",
+      "preserved": "archive/legacy-game-promo/v-fence-down.webp",
+      "sha256": "12235f9c0b14f3f5fb4a1d11cca8d04ed5bc5b9485afa135d9dc0775af333890"
+    },
+    {
+      "original": "promo/v-fence-side.webp",
+      "preserved": "archive/legacy-game-promo/v-fence-side.webp",
+      "sha256": "d217252100e37190296e348e61a7601ea8266e342c7a7f890889126fddbac91d"
+    },
+    {
+      "original": "promo/v-fence-up.webp",
+      "preserved": "archive/legacy-game-promo/v-fence-up.webp",
+      "sha256": "c8d328fa15b5dc8d2c7daae4f8053a1f9a58526df12fbf9301932179e10383fb"
+    },
+    {
+      "original": "promo/v-gate-tower.webp",
+      "preserved": "archive/legacy-game-promo/v-gate-tower.webp",
+      "sha256": "a369a96307a48f412ee520f1020c7b5ea08a9bb4b9d0372c9ae3f6050dc5eb35"
+    },
+    {
+      "original": "promo/v-island-pier.webp",
+      "preserved": "promo/v-island-pier.webp",
+      "sha256": "d06ae856af3e720111e296e245e4bbc8463eb7871b64c4b31ad45427054fd408"
+    },
+    {
+      "original": "promo/v-library.webp",
+      "preserved": "archive/legacy-game-promo/v-library.webp",
+      "sha256": "ecfc539ec20ba402ea85bdcd76ebdbb49069f4329a96a77cd4c4ccb49cc00807"
+    },
+    {
+      "original": "promo/v-mail.webp",
+      "preserved": "archive/legacy-game-promo/v-mail.webp",
+      "sha256": "b6def2a8c8f2efd41b019b61b8e391e510b42466469eddfb1bc7c345a6d2e2dd"
+    },
+    {
+      "original": "promo/wraith.webp",
+      "preserved": "promo/wraith.webp",
+      "sha256": "11d32764f753681f278f76f1e22e7db7fd6da3abb434473ada6f4b8ddc714da6"
+    },
+    {
+      "original": "promo/wyvern.webp",
+      "preserved": "promo/wyvern.webp",
+      "sha256": "b5e3a9005b4a67eb89a3bd460dcad123f538e2a41cc3a19fcf84aecc51bcebba"
+    },
+    {
+      "original": "promo/x-bone.webp",
+      "preserved": "promo/x-bone.webp",
+      "sha256": "2018b67f401c5db4a5091c9e2e8e49884bd85a868a12587f1be8d1d17afca91d"
+    },
+    {
+      "original": "promo/x-chitin.webp",
+      "preserved": "promo/x-chitin.webp",
+      "sha256": "f65b2d1f463b4027688fd25ee98948c0e6323a716a627df7e56ec5e974fd40cc"
+    },
+    {
+      "original": "promo/x-crystal.webp",
+      "preserved": "promo/x-crystal.webp",
+      "sha256": "f2b55d2842188ebfe0ca8fdf863ed337bdcf3394022137075d01af8c381d8ca3"
+    },
+    {
+      "original": "promo/x-essence.webp",
+      "preserved": "promo/x-essence.webp",
+      "sha256": "d11c346409d332b30745e046ff5cb8425c1d8e68fa6345cd499a060b6a6d9e5e"
+    },
+    {
+      "original": "promo/x-fang.webp",
+      "preserved": "promo/x-fang.webp",
+      "sha256": "82cde150d03b56d179202bf629aab6e5de7fc96f040cb96bc52ab03e82ee035a"
+    },
+    {
+      "original": "promo/x-feather.webp",
+      "preserved": "promo/x-feather.webp",
+      "sha256": "02236e1395a7275c453044aed054e3a7fefdc3a37082216a20c90cde96c9545d"
+    },
+    {
+      "original": "promo/x-fluorite.webp",
+      "preserved": "promo/x-fluorite.webp",
+      "sha256": "1d42b1c4bd091937ecb69b57009a6d0aa083af8b45d1ee49c78c28a73067a9c9"
+    },
+    {
+      "original": "promo/x-granite.webp",
+      "preserved": "promo/x-granite.webp",
+      "sha256": "da98a8c7bc30f0118f5d8cf1155ae741ccbba522dcbde1e88cbbd8e661632ee1"
+    },
+    {
+      "original": "promo/x-graphite.webp",
+      "preserved": "promo/x-graphite.webp",
+      "sha256": "2a68713cc292d49495f4cd7c0b67588ceaad553735c9355b3b6a0f64e73f8035"
+    },
+    {
+      "original": "promo/x-hide.webp",
+      "preserved": "promo/x-hide.webp",
+      "sha256": "bcbd21879e8b76b3ebd6f56e1a8109d62295da0876433e7e60af60c469a2f15e"
+    },
+    {
+      "original": "promo/x-honey.webp",
+      "preserved": "promo/x-honey.webp",
+      "sha256": "82eaa848607411e91f38599d034453bcda73a5aba4fc63c8e6837ed0cd51b253"
+    },
+    {
+      "original": "promo/x-horn.webp",
+      "preserved": "promo/x-horn.webp",
+      "sha256": "9a0b4ce6de8045e1a2c8807a91c65410428a14f8dfd1bc3961a66459fdbac687"
+    },
+    {
+      "original": "promo/x-malachite.webp",
+      "preserved": "promo/x-malachite.webp",
+      "sha256": "93164286fcf11cb7a08bf85a8a41f55115cd7d759ac21c640a287669a205e5bf"
+    },
+    {
+      "original": "promo/x-mica.webp",
+      "preserved": "promo/x-mica.webp",
+      "sha256": "4efe3a78bbe4014ec02aae94d833a78f8a6f59ab8ea115609d4938dac0280227"
+    },
+    {
+      "original": "promo/x-nugget.webp",
+      "preserved": "promo/x-nugget.webp",
+      "sha256": "761dd022a59f030d3c093d6ffcc644b38e89ad40ff0eab02b0840abe6fb5d220"
+    },
+    {
+      "original": "promo/x-ore.webp",
+      "preserved": "promo/x-ore.webp",
+      "sha256": "718bdf441ea8b5568bdb33ae91a6b992b98f3c3065af35d84019f252361242ed"
+    },
+    {
+      "original": "promo/x-quartz.webp",
+      "preserved": "promo/x-quartz.webp",
+      "sha256": "9b14deda08e4d8c9fab49bfbf52666abc5e2bbbfdd4959c4a6168bae1cfc75d5"
+    },
+    {
+      "original": "promo/x-resin.webp",
+      "preserved": "promo/x-resin.webp",
+      "sha256": "73a200b9849473032734946a9932e32126262cec5ac61ae789a067af677bacf6"
+    },
+    {
+      "original": "promo/x-scale.webp",
+      "preserved": "promo/x-scale.webp",
+      "sha256": "3b57c022817a0e852bca6031aac0b6e3bcde9ea15680e2a85f0148835a28be4c"
+    },
+    {
+      "original": "promo/x-scrap.webp",
+      "preserved": "promo/x-scrap.webp",
+      "sha256": "18f30c395628b63afdea9451496d164786c50d558721abf8d43b83af5491b8c2"
+    },
+    {
+      "original": "promo/x-selenite.webp",
+      "preserved": "promo/x-selenite.webp",
+      "sha256": "4db6731caa13ee689346f7ff77689338344bc299717b5f6ec0d216d156516781"
+    },
+    {
+      "original": "promo/x-shell.webp",
+      "preserved": "promo/x-shell.webp",
+      "sha256": "20fed1712b93eb62b5b050a2588af51b76145e6bbf3310f78b3175a944a33f85"
+    },
+    {
+      "original": "promo/x-silk.webp",
+      "preserved": "promo/x-silk.webp",
+      "sha256": "33a6d19c5a4ac1ce1d7d0ec0085c8adf9d7d30bf00058ede33f2481ec3d1264a"
+    },
+    {
+      "original": "promo/x-splinter.webp",
+      "preserved": "promo/x-splinter.webp",
+      "sha256": "942cae14063c4c6e2c674f91cbd8a1d76ac4a7fbffdd3133b31d237417916529"
+    }
+  ]
+}
