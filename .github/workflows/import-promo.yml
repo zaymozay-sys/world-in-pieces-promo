@@ -1,10 +1,6 @@
 name: Перенос графики промосайта
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/import_promo_assets.py'
 permissions:
   contents: write
 jobs:
