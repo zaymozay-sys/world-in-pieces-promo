@@ -1,0 +1,39 @@
+name: Promo integrity
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['index.html', 'promo/**', 'art/**', 'scripts/check_promo.py', '.github/workflows/promo-integrity.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_promo.py
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Check the standalone gallery and live hero legend
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={'width':390,'height':844},has_touch=True)
+              for lang, name in [('ru','Альдар'),('en','Aldar')]:
+                  page.goto(Path('index.html').resolve().as_uri()+'#promo-'+lang+'-legend')
+                  page.wait_for_function("lang => document.documentElement.lang === lang", arg=lang)
+                  section = page.locator('#promo-'+lang+'-legend')
+                  section.locator('summary').click()
+                  frame = section.frame_locator('iframe')
+                  frame.locator('#name').wait_for(state='visible',timeout=45000)
+                  assert frame.locator('#name').inner_text() == name
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 2')
+                  print(lang, 'OK')
+              browser.close()
+          PY
