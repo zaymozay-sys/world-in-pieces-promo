@@ -54,6 +54,10 @@ with sync_playwright() as p:
             root = page.locator('#promo-russian' if lang=='ru' else '#promo-english')
             # The first full-resolution illustration exercises the data-full path.
             check_image(page,root.locator('img[data-full]').first)
+            gems = page.locator('#promo-'+lang+'-gems img')
+            assert gems.count() == 10
+            for i in (0,9):
+                check_image(page,gems.nth(i))
             legend = page.locator('#promo-'+lang+'-legend')
             button = legend.locator('a.promo-legend-button')
             size = button.bounding_box()
